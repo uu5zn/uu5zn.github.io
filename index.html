@@ -409,11 +409,11 @@
                         <a href="/market-analysis" class="nav-item" data-route="market-analysis">📈 市场分析</a>
                         <a href="/depth-zf" class="nav-item" data-route="depth-zf">📊 涨幅分布</a>
                         <a href="/depth-zs" class="nav-item" data-route="depth-zs">🚀 主升概念</a>
-                        <a href="/depth-tdx" class="nav-item" data-route="depth-tdx">📋 TDX综合</a>
-                        <a href="/depth-ai" class="nav-item" data-route="depth-ai">🤖 AI分析</a>
-                        <a href="/depth-zsai" class="nav-item" data-route="depth-zsai">📈 走势AI</a>
+                        <a href="/depth-tdx" class="nav-item" data-route="depth-tdx">📋 TDX综合分析</a>
+                        <a href="/depth-ai" class="nav-item" data-route="depth-ai">🤖 AI分析摘要</a>
+                        <a href="/depth-zsai" class="nav-item" data-route="depth-zsai">📈 指标AI分析</a>
                         <a href="/depth-hb" class="nav-item" data-route="depth-hb">🔗 合并解读</a>
-                        <a href="/depth-etf" class="nav-item" data-route="depth-etf">💹 ETF申赎</a>
+                        <a href="/depth-etf" class="nav-item" data-route="depth-etf">💹 ETF申赎分析</a>
                         <a href="/risk-environment" class="nav-item" data-route="risk-environment">⚠️ 风险环境</a>
                     </div>
                 </div>
@@ -858,13 +858,13 @@
                     </div>
                 </div>
 
-                <!-- ↓ 以下图片已迁移至对应的深度分析报告（涨幅分布/主升概念/走势AI分析），此处保留热点行业作为快速索引 -->
+                <!-- ↓ 以下图片已迁移至对应的深度分析报告（涨幅分布/主升概念/指标AI分析），此处保留热点行业作为快速索引 -->
                 <div style="background-color: var(--dark-bg); padding: 20px; border-radius: 12px; border: 1px solid var(--border-color);">
                     <h4 style="color: var(--primary-color); margin-bottom: 8px; font-size: 1rem;">🔻 当前热点行业</h4>
                     <p style="color: var(--text-secondary); font-size: 0.85rem; margin-bottom: 12px;">近1月行业表现分析：美股医药领涨(+8.14%)，美股金融紧随其后(+6.95%)，美股工业表现稳健(+4.66%)。美股科技(-3.68%)和能源(-8.76%)表现落后，显示市场风格向价值股切换。融资余额15018亿，流动性环境宽松。</p>
                     <img src="output/global_sectors.svg" alt="全球行业分布" style="width: 100%; border-radius: 8px;">
                 </div>
-                <p style="color: var(--text-secondary); font-size: 0.85rem; margin-top: 15px;">📌 更多市场图表（价格分位数分布、60日涨幅分析、市场情绪、甘特图等）已整合到导航栏「涨幅分布」「主升概念」「走势AI分析」等深度报告中。</p>
+                <p style="color: var(--text-secondary); font-size: 0.85rem; margin-top: 15px;">📌 更多市场图表（价格分位数分布、60日涨幅分析、市场情绪、甘特图等）已整合到导航栏「涨幅分布」「主升概念」「指标AI分析」等深度报告中。</p>
             </section>
             
             <section id="page-risk-environment" class="page-section">
@@ -901,19 +901,19 @@
             
             <!-- ====== 深度分析报告 ====== -->
             <section id="page-depth-zf" class="page-section">
-                <h2 style="color: var(--primary-color); border-bottom: 2px solid var(--primary-color); padding-bottom: 10px; margin-bottom: 20px;">📊 涨幅分布报告</h2>
+                <h2 style="color: var(--primary-color); border-bottom: 2px solid var(--primary-color); padding-bottom: 10px; margin-bottom: 20px;">📊 涨幅分布</h2>
                 <div id="depth-zf-container" class="depth-report-container" style="background-color: var(--dark-bg); padding: 20px; border-radius: 12px; border: 1px solid var(--border-color);">
                     <div class="loading"><div class="loading-spinner"></div><p>正在加载报告...</p></div>
                 </div>
             </section>
             <section id="page-depth-zs" class="page-section">
-                <h2 style="color: var(--primary-color); border-bottom: 2px solid var(--primary-color); padding-bottom: 10px; margin-bottom: 20px;">🚀 主升概念报告</h2>
+                <h2 style="color: var(--primary-color); border-bottom: 2px solid var(--primary-color); padding-bottom: 10px; margin-bottom: 20px;">🚀 主升概念</h2>
                 <div id="depth-zs-container" class="depth-report-container" style="background-color: var(--dark-bg); padding: 20px; border-radius: 12px; border: 1px solid var(--border-color);">
                     <div class="loading"><div class="loading-spinner"></div><p>正在加载报告...</p></div>
                 </div>
             </section>
             <section id="page-depth-tdx" class="page-section">
-                <h2 style="color: var(--primary-color); border-bottom: 2px solid var(--primary-color); padding-bottom: 10px; margin-bottom: 20px;">📋 TDX综合分析报告</h2>
+                <h2 style="color: var(--primary-color); border-bottom: 2px solid var(--primary-color); padding-bottom: 10px; margin-bottom: 20px;">📋 TDX综合分析</h2>
                 <div id="depth-tdx-container" class="depth-report-container" style="background-color: var(--dark-bg); padding: 20px; border-radius: 12px; border: 1px solid var(--border-color);">
                     <div class="loading"><div class="loading-spinner"></div><p>正在加载报告...</p></div>
                 </div>
@@ -925,7 +925,7 @@
                 </div>
             </section>
             <section id="page-depth-zsai" class="page-section">
-                <h2 style="color: var(--primary-color); border-bottom: 2px solid var(--primary-color); padding-bottom: 10px; margin-bottom: 20px;">📈 走势AI分析报告</h2>
+                <h2 style="color: var(--primary-color); border-bottom: 2px solid var(--primary-color); padding-bottom: 10px; margin-bottom: 20px;">📈 指标AI分析</h2>
                 <div id="depth-zsai-container" class="depth-report-container" style="background-color: var(--dark-bg); padding: 20px; border-radius: 12px; border: 1px solid var(--border-color);">
                     <div class="loading"><div class="loading-spinner"></div><p>正在加载报告...</p></div>
                 </div>
@@ -937,7 +937,7 @@
                 </div>
             </section>
             <section id="page-depth-etf" class="page-section">
-                <h2 style="color: var(--primary-color); border-bottom: 2px solid var(--primary-color); padding-bottom: 10px; margin-bottom: 20px;">💹 ETF申赎与成交额占比分析报告</h2>
+                <h2 style="color: var(--primary-color); border-bottom: 2px solid var(--primary-color); padding-bottom: 10px; margin-bottom: 20px;">💹 ETF申赎分析</h2>
                 <div id="depth-etf-container" class="depth-report-container" style="background-color: var(--dark-bg); padding: 20px; border-radius: 12px; border: 1px solid var(--border-color);">
                     <div class="loading"><div class="loading-spinner"></div><p>正在加载报告...</p></div>
                 </div>
@@ -991,10 +991,10 @@
                 'depth-zf': { name: '📊 涨幅分布', filename: 'output/1-涨幅分布报.md' },
                 'depth-zs': { name: '🚀 主升概念', filename: 'output/2-主升概念报.md' },
                 'depth-ai': { name: '🤖 AI分析摘要', filename: 'output/3-ai_analysis_summary.md' },
-                'depth-zsai': { name: '📈 走势AI分析', filename: 'output/3-走势AI分析报.md' },
+                'depth-zsai': { name: '📈 指标AI分析', filename: 'output/3-走势AI分析报.md' },
                 'depth-hb': { name: '🔗 合并解读', filename: 'output/4-合并解读.md' },
-                'depth-tdx': { name: '📋 TDX综合', filename: 'output/5-TDX综合分析报.md' },
-                'depth-etf': { name: '💹 ETF申赎', filename: 'output/etf_report.md' }
+                'depth-tdx': { name: '📋 TDX综合分析', filename: 'output/5-TDX综合分析报.md' },
+                'depth-etf': { name: '💹 ETF申赎分析', filename: 'output/etf_report.md' }
             },
             // Marked配置
             markedOptions: {
@@ -1074,13 +1074,13 @@
                 canonical: 'https://uu5zn.github.io/market-analysis'
             },
             'depth-zf': {
-                title: '涨幅分布报告 | 风向日报 - 市场观察日报',
+                title: '涨幅分布 | 风向日报 - 市场观察日报',
                 description: '市场观察日报：个股数量分布矩阵、60日涨幅分析、价格分位数分布、成交额集中度与价格指数。',
                 keywords: '涨幅分布, 价格分位数, 成交额集中度, 个股分布, 市场观察',
                 canonical: 'https://uu5zn.github.io/depth-zf'
             },
             'depth-zs': {
-                title: '主升概念报告 | 风向日报 - 市场主升浪概念日报',
+                title: '主升概念 | 风向日报 - 市场主升浪概念日报',
                 description: '市场主升浪概念日报：市场情绪概况、行业-概念关联、概念热度排行、概念热度变迁。',
                 keywords: '主升浪, 概念热度, 行业概念, 市场情绪, 概念变迁',
                 canonical: 'https://uu5zn.github.io/depth-zs'
@@ -1092,9 +1092,9 @@
                 canonical: 'https://uu5zn.github.io/depth-ai'
             },
             'depth-zsai': {
-                title: '走势AI分析 | 风向日报 - 市场指标AI分析报告',
-                description: '市场指标AI分析：21个市场指标的趋势与转折点分析、指标相关性、AI深度分析。',
-                keywords: '走势AI, 指标分析, 趋势分析, 转折点, AI分析',
+                title: '指标AI分析 | 风向日报 - 市场指标AI分析报告',
+                description: '市场指标AI分析：数据日期、摘要与结论，及市场指标近100日走势图；明细数据见结构化结果。',
+                keywords: '指标AI分析, 指标分析, 趋势分析, 转折点, AI分析',
                 canonical: 'https://uu5zn.github.io/depth-zsai'
             },
             'depth-hb': {
@@ -1104,7 +1104,7 @@
                 canonical: 'https://uu5zn.github.io/depth-hb'
             },
             'depth-tdx': {
-                title: 'TDX综合 | 风向日报 - TDX综合分析报告',
+                title: 'TDX综合分析 | 风向日报 - TDX综合分析报告',
                 description: 'TDX综合分析：市场概览、行业概念热点、资金面分析、持续性与结构特征、资本行为质量。',
                 keywords: 'TDX, 综合分析, 行业热点, 资金面, 资本质量',
                 canonical: 'https://uu5zn.github.io/depth-tdx'
@@ -1176,11 +1176,11 @@
                         'oil-gold-ratio': '油金比与国债',
                         'depth-zf': '涨幅分布',
                         'depth-zs': '主升概念',
-                        'depth-ai': 'AI分析',
-                        'depth-zsai': '走势AI分析',
+                        'depth-ai': 'AI分析摘要',
+                        'depth-zsai': '指标AI分析',
                         'depth-hb': '合并解读',
-                        'depth-tdx': 'TDX综合',
-                        'depth-etf': 'ETF申赎',
+                        'depth-tdx': 'TDX综合分析',
+                        'depth-etf': 'ETF申赎分析',
                         'risk-environment': '风险环境'
                     };
                     breadcrumbData.itemListElement.push({
