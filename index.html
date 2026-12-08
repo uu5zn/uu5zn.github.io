@@ -317,6 +317,8 @@
         .sidebar-analysis pre { display: none; }
         .content { flex: 1; min-width: 0; background: linear-gradient(135deg, var(--dark-card), rgba(52, 152, 219, 0.03)); border-radius: 16px; padding: 30px; border: 1px solid var(--border-color); box-shadow: 0 8px 32px rgba(0,0,0,0.2); word-break: break-word; overflow-wrap: break-word; }
         .content img, .content svg, .markdown-content img, .markdown-content svg, .mermaid svg { max-width: 100% !important; height: auto; }
+        /* 2026-12-08 新图：白底宽幅 PNG（份额vs指数）在深色报告里单独排版——居中、留白、浅色托底与细边框 */
+        .markdown-content img[src$=".png"] { display: block; margin: 18px auto 14px; max-width: 100% !important; height: auto; background: #fff; padding: 8px; border: 1px solid var(--border-color); border-radius: 10px; box-shadow: 0 4px 16px rgba(0,0,0,0.25); }
         .depth-report-container { max-width: 100%; overflow-x: auto; }
         .depth-report-container .markdown-content table { display: block; overflow-x: auto; white-space: nowrap; }
         .markdown-content { animation: fadeIn 0.5s ease-out; }
