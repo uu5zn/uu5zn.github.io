@@ -1575,13 +1575,15 @@
                 // 修复图片路径：md中的相对路径需补output/前缀才能在浏览器中正确加载
                 // ![xxx](图片.svg) → ![xxx](output/图片.svg)
                 // ![xxx](./tdx_xxx.svg) → ![xxx](output/tdx_xxx.svg)
+                // 2026-12-08 扩展：SVG 之外还需覆盖 PNG（份额vs指数图），否则 SPA 路由
+                // /depth-etf 下浏览器按根路径解析 → 404。
                 mdContent = mdContent.replace(
-                    /!\[([^\]]*)\]\(\.\/?([^)]+\.svg)\)/g,
+                    /!\[([^\]]*)\]\(\.\/?([^)]+\.(?:svg|png|jpe?g|gif|webp))\)/gi,
                     '![$1](output/$2)'
                 );
                 // 也处理没有./前缀的（但要排除http和output/开头的）
                 mdContent = mdContent.replace(
-                    /!\[([^\]]*)\]\((?!output\/|https?:\/\/)([^)]+\.svg)\)/g,
+                    /!\[([^\]]*)\]\((?!output\/|https?:\/\/)([^)]+\.(?:svg|png|jpe?g|gif|webp))\)/gi,
                     '![$1](output/$2)'
                 );
                 
