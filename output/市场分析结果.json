@@ -1,16 +1,20 @@
 {
   "insights": [
     [
+      "行业轮动",
+      "行业轮动强度2.26% 美股能源, 美股工业"
+    ],
+    [
       "指数差异",
       "纳指-10.89% 标普-8.73% 罗素-7.21% 价值风格"
     ],
     [
       "风险环境",
-      "VIX26.23 美国债4.93% 🔴 高风险"
+      "VIX25.95 美国债4.93% 🔴 高风险"
     ],
     [
       "中美联动",
-      "恒指-2.24% 汇率-0.02% 💪 港股显著跑赢 HSI-RS2000(30d:0.398)"
+      "恒指-4.98% 汇率-0.04% 🤝 基本同步 HSI-RS2000(30d:0.386)"
     ],
     [
       "流动性",
@@ -18,36 +22,36 @@
     ],
     [
       "股债利差",
-      "利差-6.93(67分位)"
+      "利差-6.99(53分位)"
     ],
     [
       "油金比",
-      "当前值0.022(80分位) 当日-0.21% 偏离度1.215(中度偏离)"
+      "当前值0.021(64分位) 当日-6.20% 偏离度0.878(轻微偏离)"
     ],
     [
       "偏离预警",
-      "中美国债利差与沪深300的正相关关系正在断裂：历史平均相关0.07，近期0.36，漂移+0.29"
+      "中美国债利差与沪深300的正相关关系正在断裂：历史平均相关0.07，近期0.49，漂移+0.43"
     ],
     [
       "偏离预警",
-      "美国10年期国债收益率的Z-score(-0.98)低于基准低于应有的水平(-2.28)，分歧-3.26σ"
+      "中国10Y国债收益率的Z-score(-2.19)低于基准低于应有的水平(-0.84)，分歧-3.02σ"
     ],
     [
       "偏离预警",
-      "日经225与标普500的正相关关系正在断裂：历史平均相关0.10，近期0.65，漂移+0.55"
+      "纳斯达克100(科技)当前水平偏高于基准应有的预测值，残差15.39（阈值7.22）"
     ]
   ],
   "detailed_output": {
-    "sector_rotation": "",
+    "sector_rotation": "\n📊 近1月行业表现:\n  1. 美股能源: -3.95% (当日: -1.64%)\n  2. 美股工业: -4.12% (当日: -3.63%)\n  3. 美股医药: -4.36% (当日: -2.27%)\n  4. 美股消费: -5.06% (当日: -2.01%)\n  5. 美股金融: -6.08% (当日: -2.72%)\n  6. 美股科技: -8.08% (当日: -3.23%)\n\n🏆 领涨: 美股能源, 美股工业\n📉 落后: 美股金融, 美股科技\n",
     "index_divergence": "\n📊 近30日涨跌幅:\n  纳斯达克100: -10.89% (当日: -3.03%, 波动率: 38.1%)\n  标普500:     -8.73% (当日: -2.91%, 波动率: 27.8%)\n  罗素2000:    -7.21% (当日: -2.99%, 波动率: 24.9%)\n\n🔗 日收益率相关性:\n  纳指-标普:   0.878\n  纳指-罗素:   0.859\n  标普-罗素:   0.850\n\n📈 近期趋势:\n  纳指: 上涨趋势\n  标普: 下跌趋势\n  罗素: 上涨趋势\n",
-    "risk_regime": "\n📊 当前风险指标:\n  VIX:        26.23 (86分位) 当日: +26.53% 5日变化: +21.04%\n  10Y国债:    4.93% (46分位) 当日: -0.16% 5日变化: -1.85%\n\n📈 近期趋势:\n  VIX: 五日下降 (+21.04%)\n  国债: 五日下降 (-1.85%)\n\n� 股债30日相关性(5日平滑): 0.574\n\n�️  综合风险评分: 3/4\n🎯 风险等级: 🔴 高风险\n",
-    "china_us_linkage": "\n📊 市场表现 (30日):\n  恒生指数:    -2.24% (当日: -0.49%)\n  标普500:     -8.73% (当日: -2.91%)\n  人民币汇率:  6.6685 (当日: -0.08% 5日: -0.02%, 30日: +0.11%)\n\n📊 罗素2000表现:\n  罗素2000:    -7.21% (当日: -2.99%)\n\n🔗 HSI与RS2000相关性分析(5日平滑):\n  30日相关性:  0.398\n  60日相关性:  0.218\n  90日相关性:  0.198\n\n📈 相对强弱: 💪 港股显著跑赢 (差值: +6.48%)\n",
-    "liquidity_conditions": "\n📊 流动性指标:\n  融资余额: 11545亿\n    ├─当日: +0.47%\n    ├─5日变化: +0.22%\n    └─30日变化: -5.23%\n  Shibor 1M: 1.38%\n    └─日变化: +0.00%\n  中美国债利差: -340.55bp (当日: -2bp 5日变化: +12bp)\n",
-    "pe_bond_spread": "\n📊 股债性价比指标:\n  中国10年期国债收益率: 1.52% (当日: -0.80% 5日变化: -2.14%)\n  上证50滚动市盈率:     11.83 (当日: -1.50% 5日变化: +1.72%)\n  股债利差:             -6.93 (当日: +0.03 5日变化: +0.01)\n",
-    "oil_gold_ratio": "\n📊 油金比指标:\n  当前值: 0.022 (80分位)\n  当日变化: -0.21%\n  5日变化: +2.68%\n  30日变化: -9.92%\n\n📏 标准化处理:\n  油金比Z-score: +0.920 (均值: 0.0183, 标准差: 0.0039)\n  美债Z-score: -0.295\n\n📐 偏离度分析:\n  偏离度: 1.215\n  偏离档次: 中度偏离\n"
+    "risk_regime": "\n📊 当前风险指标:\n  VIX:        25.95 (85分位) 当日: -1.07% 5日变化: +11.56%\n  10Y国债:    4.93% (46分位) 当日: -0.16% 5日变化: -1.85%\n\n📈 近期趋势:\n  VIX: 五日下降 (+11.56%)\n  国债: 五日下降 (-1.85%)\n\n� 股债30日相关性(5日平滑): 0.574\n\n�️  综合风险评分: 3/4\n🎯 风险等级: 🔴 高风险\n",
+    "china_us_linkage": "\n📊 市场表现 (30日):\n  恒生指数:    -4.98% (当日: -0.88%)\n  标普500:     -8.73% (当日: -2.91%)\n  人民币汇率:  6.6676 (当日: -0.09% 5日: -0.04%, 30日: +0.10%)\n\n📊 罗素2000表现:\n  罗素2000:    -7.21% (当日: -2.99%)\n\n🔗 HSI与RS2000相关性分析(5日平滑):\n  30日相关性:  0.386\n  60日相关性:  0.209\n  90日相关性:  0.186\n\n📈 相对强弱: 🤝 基本同步 (差值: +3.74%)\n",
+    "liquidity_conditions": "\n📊 流动性指标:\n  融资余额: 11545亿\n    ├─当日: +0.47%\n    ├─5日变化: +0.22%\n    └─30日变化: -5.23%\n  Shibor 1M: 1.38%\n    └─日变化: +0.00%\n  中美国债利差: -340.55bp (当日: +0bp 5日变化: +5bp)\n",
+    "pe_bond_spread": "\n📊 股债性价比指标:\n  中国10年期国债收益率: 1.52% (当日: -0.47% 5日变化: -2.61%)\n  上证50滚动市盈率:     11.75 (当日: -2.16% 5日变化: +1.03%)\n  股债利差:             -6.99 (当日: +0.04 5日变化: +0.02)\n",
+    "oil_gold_ratio": "\n📊 油金比指标:\n  当前值: 0.021 (64分位)\n  当日变化: -6.20%\n  5日变化: -3.48%\n  30日变化: -15.32%\n\n📏 标准化处理:\n  油金比Z-score: +0.584 (均值: 0.0183, 标准差: 0.0039)\n  美债Z-score: -0.295\n\n📐 偏离度分析:\n  偏离度: 0.878\n  偏离档次: 轻微偏离\n"
   },
   "ai_insights": {
-    "timestamp": "2026-12-11T01:20:04.706850",
+    "timestamp": "2026-12-11T11:01:14.272701",
     "cross_indicator_analysis": {
       "correlations": [],
       "conflicts": [],
@@ -78,9 +82,9 @@
     }
   },
   "divergence_analysis": {
-    "total_signals": 22,
-    "high_severity": 16,
-    "medium_severity": 6,
+    "total_signals": 26,
+    "high_severity": 23,
+    "medium_severity": 3,
     "low_severity": 0,
     "by_group": {
       "中美联动": [
@@ -88,12 +92,12 @@
           "indicator": "^HSI",
           "benchmark": "^GSPC",
           "method": "correlation_drift",
-          "severity": 0.8,
+          "severity": 0.73,
           "direction": "positive",
-          "description": "恒生指数与标普500的正相关关系正在断裂：历史平均相关0.15，近期0.45，漂移+0.30",
-          "current_value": 0.4529,
-          "expected_value": 0.1485,
-          "detail": "当前值在MA5之上方（向下），MA10之下方（向上），MA20之下方（向下），MA60之下方（向下）；均线纠结。"
+          "description": "恒生指数与标普500的正相关关系正在断裂：历史平均相关0.15，近期0.43，漂移+0.28",
+          "current_value": 0.4285,
+          "expected_value": 0.1484,
+          "detail": "当前值在MA5之下方（向下），MA10之下方（向上），MA20之下方（向下），MA60之下方（向下）；短中期空头排列。"
         },
         {
           "indicator": "CNY=X",
@@ -103,7 +107,7 @@
           "direction": "positive",
           "description": "人民币汇率的Z-score(-0.45)高于基准高于应有的水平(-2.07)，分歧+1.63σ",
           "current_value": -0.4464,
-          "expected_value": -2.0746,
+          "expected_value": -2.0745,
           "detail": "当前值在MA5之下方（向上），MA10之上方（平缓），MA20之上方（平缓），MA60之下方（平缓）；均线纠结。"
         }
       ],
@@ -115,8 +119,8 @@
           "severity": 1.0,
           "direction": "positive",
           "description": "美国科技与QQQ的正相关关系正在断裂：历史平均相关0.96，近期0.99，漂移+0.04",
-          "current_value": 0.9928,
-          "expected_value": 0.9553,
+          "current_value": 0.9931,
+          "expected_value": 0.9554,
           "detail": "当前值在MA5之下方（向下），MA10之下方（向上），MA20之下方（向下），MA60之下方（向下）；短中期空头排列。"
         },
         {
@@ -126,9 +130,9 @@
           "severity": 1.0,
           "direction": "positive",
           "description": "欧洲科技与美国科技的正相关关系正在断裂：历史平均相关0.36，近期0.69，漂移+0.33",
-          "current_value": 0.6869,
-          "expected_value": 0.3604,
-          "detail": "当前值在MA5之上方（向下），MA10之上方（向上），MA20之下方（向下），MA60之下方（向下）；均线纠结。"
+          "current_value": 0.6876,
+          "expected_value": 0.3599,
+          "detail": "当前值在MA5之下方（向下），MA10之下方（向上），MA20之下方（向下），MA60之下方（向下）；短中期空头排列。"
         },
         {
           "indicator": "Europe_Financial",
@@ -136,21 +140,32 @@
           "method": "correlation_drift",
           "severity": 1.0,
           "direction": "positive",
-          "description": "欧洲金融与美国金融的正相关关系正在断裂：历史平均相关-0.16，近期0.45，漂移+0.62",
-          "current_value": 0.4536,
-          "expected_value": -0.1621,
-          "detail": "当前值在MA5之下方（向上），MA10之上方（向上），MA20之上方（向上），MA60之下方（向上）；均线纠结。"
+          "description": "欧洲金融与美国金融的正相关关系正在断裂：历史平均相关-0.16，近期0.45，漂移+0.61",
+          "current_value": 0.4504,
+          "expected_value": -0.1623,
+          "detail": "当前值在MA5之下方（向下），MA10之下方（向上），MA20之下方（向下），MA60之下方（向下）；均线纠结。"
         },
         {
-          "indicator": "Europe_Healthcare",
-          "benchmark": "US_Healthcare",
+          "indicator": "Europe_Industrials",
+          "benchmark": "US_Industrials",
+          "method": "correlation_drift",
+          "severity": 0.8,
+          "direction": "positive",
+          "description": "欧洲工业与美国工业的正相关关系正在断裂：历史平均相关0.39，近期0.71，漂移+0.32",
+          "current_value": 0.706,
+          "expected_value": 0.3889,
+          "detail": "当前值在MA5之下方（向下），MA10之下方（向下），MA20之下方（向下），MA60之上方（向上）；均线纠结。"
+        },
+        {
+          "indicator": "Europe_Industrials",
+          "benchmark": "US_Industrials",
           "method": "zscore_divergence",
-          "severity": 0.52,
-          "direction": "negative",
-          "description": "欧洲医药的Z-score(-0.80)低于基准低于应有的水平(0.76)，分歧-1.56σ",
-          "current_value": -0.7972,
-          "expected_value": 0.7584,
-          "detail": "当前值在MA5之上方（向上），MA10之上方（向上），MA20之上方（向下），MA60之下方（向下）；短中期多头排列。"
+          "severity": 0.76,
+          "direction": "positive",
+          "description": "欧洲工业的Z-score(0.56)高于基准高于应有的水平(-1.71)，分歧+2.27σ",
+          "current_value": 0.5565,
+          "expected_value": -1.7087,
+          "detail": "当前值在MA5之下方（向下），MA10之下方（向下），MA20之下方（向下），MA60之上方（向上）；均线纠结。"
         }
       ],
       "国内指标": [
@@ -160,10 +175,21 @@
           "method": "correlation_drift",
           "severity": 1.0,
           "direction": "positive",
-          "description": "中美国债利差与沪深300的正相关关系正在断裂：历史平均相关0.07，近期0.36，漂移+0.29",
-          "current_value": 0.3595,
-          "expected_value": 0.0662,
-          "detail": "当前值在MA5之上方（向上），MA10之上方（向下），MA20之上方（向下），MA60之上方（向下）；均线纠结。"
+          "description": "中美国债利差与沪深300的正相关关系正在断裂：历史平均相关0.07，近期0.49，漂移+0.43",
+          "current_value": 0.4941,
+          "expected_value": 0.0683,
+          "detail": "当前值在MA5之上方（向上），MA10之上方（向下），MA20之上方（向上），MA60之上方（向下）；均线纠结。"
+        },
+        {
+          "indicator": "中国国债收益率10年",
+          "benchmark": "ETF_510300",
+          "method": "zscore_divergence",
+          "severity": 1.0,
+          "direction": "negative",
+          "description": "中国10Y国债收益率的Z-score(-2.19)低于基准低于应有的水平(-0.84)，分歧-3.02σ",
+          "current_value": -2.1854,
+          "expected_value": -0.838,
+          "detail": "当前值在MA5之下方（向下），MA10之下方（向下），MA20之下方（向下），MA60之下方（向下）；短中期空头排列。"
         },
         {
           "indicator": "Shibor 1M",
@@ -179,23 +205,12 @@
         {
           "indicator": "中国国债收益率10年",
           "benchmark": "ETF_510300",
-          "method": "zscore_divergence",
-          "severity": 0.96,
-          "direction": "negative",
-          "description": "中国10Y国债收益率的Z-score(-2.01)低于基准低于应有的水平(-0.87)，分歧-2.88σ",
-          "current_value": -2.0129,
-          "expected_value": -0.8711,
-          "detail": "当前值在MA5之下方（向下），MA10之下方（向下），MA20之下方（向下），MA60之下方（向下）；短中期空头排列。"
-        },
-        {
-          "indicator": "中国国债收益率10年",
-          "benchmark": "ETF_510300",
           "method": "regression_residual",
-          "severity": 0.76,
+          "severity": 0.97,
           "direction": "negative",
-          "description": "中国10Y国债收益率当前水平偏低于基准应有的预测值，残差-0.05（阈值0.04）",
-          "current_value": -0.0587,
-          "expected_value": -0.0137,
+          "description": "中国10Y国债收益率当前水平偏低于基准应有的预测值，残差-0.06（阈值0.04）",
+          "current_value": -0.074,
+          "expected_value": -0.0142,
           "detail": "当前值在MA5之下方（向下），MA10之下方（向下），MA20之下方（向下），MA60之下方（向下）；短中期空头排列。"
         }
       ],
@@ -209,7 +224,7 @@
           "description": "黄金价格的Z-score(-1.32)低于基准低于应有的水平(-2.28)，分歧-3.60σ",
           "current_value": -1.3184,
           "expected_value": -2.279,
-          "detail": "当前值在MA5之下方（向上），MA10之下方（向上），MA20之下方（向下），MA60之下方（向下）；均线纠结。"
+          "detail": "当前值在MA5之下方（向上），MA10之上方（向上），MA20之上方（向下），MA60之下方（向下）；均线纠结。"
         },
         {
           "indicator": "CNY=X",
@@ -236,6 +251,17 @@
       ],
       "美股内部": [
         {
+          "indicator": "QQQ",
+          "benchmark": "^GSPC",
+          "method": "regression_residual",
+          "severity": 1.0,
+          "direction": "positive",
+          "description": "纳斯达克100(科技)当前水平偏高于基准应有的预测值，残差15.39（阈值7.22）",
+          "current_value": 15.5658,
+          "expected_value": 0.1718,
+          "detail": "当前值在MA5之下方（向下），MA10之下方（向上），MA20之下方（向下），MA60之下方（向下）；均线纠结。"
+        },
+        {
           "indicator": "^TNX",
           "benchmark": "^GSPC",
           "method": "zscore_divergence",
@@ -252,89 +278,111 @@
           "method": "correlation_drift",
           "severity": 1.0,
           "direction": "positive",
-          "description": "日经225与标普500的正相关关系正在断裂：历史平均相关0.10，近期0.65，漂移+0.55",
-          "current_value": 0.6531,
+          "description": "日经225与标普500的正相关关系正在断裂：历史平均相关0.10，近期0.58，漂移+0.48",
+          "current_value": 0.58,
           "expected_value": 0.1,
+          "detail": "当前值在MA5之下方（向下），MA10之下方（向上），MA20之下方（向下），MA60之下方（向下）；均线纠结。"
+        },
+        {
+          "indicator": "^N225",
+          "benchmark": "^GSPC",
+          "method": "regression_residual",
+          "severity": 1.0,
+          "direction": "positive",
+          "description": "日经225当前水平偏高于基准应有的预测值，残差3374.25（阈值1261.90）",
+          "current_value": 3376.6653,
+          "expected_value": 2.4136,
           "detail": "当前值在MA5之下方（向下），MA10之下方（向上），MA20之下方（向下），MA60之下方（向下）；均线纠结。"
         },
         {
           "indicator": "VNQ",
           "benchmark": "^GSPC",
           "method": "zscore_divergence",
-          "severity": 0.87,
+          "severity": 0.9,
           "direction": "positive",
-          "description": "REITs(房地产)的Z-score(1.17)高于基准高于应有的水平(-1.43)，分歧+2.60σ",
-          "current_value": 1.1724,
-          "expected_value": -1.4269,
-          "detail": "当前值在MA5之上方（向上），MA10之上方（向上），MA20之上方（向下），MA60之上方（向上）；短中期多头排列。"
+          "description": "REITs(房地产)的Z-score(0.43)高于基准高于应有的水平(-2.28)，分歧+2.71σ",
+          "current_value": 0.4291,
+          "expected_value": -2.279,
+          "detail": "当前值在MA5之下方（向上），MA10之下方（向上），MA20之下方（向下），MA60之上方（向上）；均线纠结。"
         }
       ],
       "行业轮动": [
+        {
+          "indicator": "XLF",
+          "benchmark": "^GSPC",
+          "method": "regression_residual",
+          "severity": 1.0,
+          "direction": "negative",
+          "description": "金融板块当前水平偏低于基准应有的预测值，残差-1.76（阈值1.08）",
+          "current_value": -1.7663,
+          "expected_value": -0.0055,
+          "detail": "当前值在MA5之下方（向下），MA10之下方（向上），MA20之下方（向下），MA60之下方（向下）；短中期空头排列。"
+        },
         {
           "indicator": "XLV",
           "benchmark": "^GSPC",
           "method": "correlation_drift",
           "severity": 1.0,
           "direction": "negative",
-          "description": "医药板块与标普500的正相关关系正在断裂：历史平均相关0.75，近期0.20，漂移-0.55",
-          "current_value": 0.2017,
-          "expected_value": 0.7479,
-          "detail": "当前值在MA5之下方（向上），MA10之上方（向上），MA20之下方（向下），MA60之上方（向上）；均线纠结。"
+          "description": "医药板块与标普500的正相关关系正在断裂：历史平均相关0.75，近期0.30，漂移-0.45",
+          "current_value": 0.2957,
+          "expected_value": 0.7478,
+          "detail": "当前值在MA5之下方（向上），MA10之下方（向上），MA20之下方（向下），MA60之上方（向上）；均线纠结。"
         },
         {
-          "indicator": "XLI",
+          "indicator": "XLY",
           "benchmark": "^GSPC",
           "method": "regression_residual",
-          "severity": 0.94,
-          "direction": "positive",
-          "description": "工业板块当前水平偏高于基准应有的预测值，残差3.81（阈值2.69）",
-          "current_value": 3.8207,
-          "expected_value": 0.0127,
-          "detail": "当前值在MA5之下方（向下），MA10之上方（向上），MA20之上方（向上），MA60之上方（向下）；均线纠结。"
+          "severity": 1.0,
+          "direction": "negative",
+          "description": "消费板块当前水平偏低于基准应有的预测值，残差-4.11（阈值2.05）",
+          "current_value": -4.1564,
+          "expected_value": -0.0459,
+          "detail": "当前值在MA5之下方（向下），MA10之下方（向上），MA20之下方（向下），MA60之下方（向上）；均线纠结。"
+        },
+        {
+          "indicator": "XLV",
+          "benchmark": "^GSPC",
+          "method": "regression_residual",
+          "severity": 0.85,
+          "direction": "negative",
+          "description": "医药板块当前水平偏低于基准应有的预测值，残差-4.44（阈值3.48）",
+          "current_value": -4.308,
+          "expected_value": 0.1367,
+          "detail": "当前值在MA5之下方（向上），MA10之下方（向上），MA20之下方（向下），MA60之上方（向上）；均线纠结。"
         },
         {
           "indicator": "XLV",
           "benchmark": "^GSPC",
           "method": "zscore_divergence",
-          "severity": 0.73,
+          "severity": 0.82,
           "direction": "positive",
-          "description": "医药板块的Z-score(0.76)高于基准高于应有的水平(-1.43)，分歧+2.19σ",
-          "current_value": 0.7584,
-          "expected_value": -1.4269,
-          "detail": "当前值在MA5之下方（向上），MA10之上方（向上），MA20之下方（向下），MA60之上方（向上）；均线纠结。"
+          "description": "医药板块的Z-score(0.17)高于基准高于应有的水平(-2.28)，分歧+2.45σ",
+          "current_value": 0.1735,
+          "expected_value": -2.279,
+          "detail": "当前值在MA5之下方（向上），MA10之下方（向上），MA20之下方（向下），MA60之上方（向上）；均线纠结。"
+        },
+        {
+          "indicator": "XLE",
+          "benchmark": "^GSPC",
+          "method": "regression_residual",
+          "severity": 0.79,
+          "direction": "positive",
+          "description": "能源板块当前水平偏高于基准应有的预测值，残差2.44（阈值2.05）",
+          "current_value": 2.4962,
+          "expected_value": 0.0537,
+          "detail": "当前值在MA5之下方（向下），MA10之下方（向上），MA20之下方（向上），MA60之下方（向下）；均线纠结。"
         },
         {
           "indicator": "XLY",
           "benchmark": "^GSPC",
           "method": "zscore_divergence",
-          "severity": 0.61,
+          "severity": 0.68,
           "direction": "positive",
-          "description": "消费板块的Z-score(0.39)高于基准高于应有的水平(-1.43)，分歧+1.82σ",
-          "current_value": 0.39,
-          "expected_value": -1.4269,
-          "detail": "当前值在MA5之下方（向下），MA10之下方（向上），MA20之下方（向下），MA60之上方（向上）；均线纠结。"
-        },
-        {
-          "indicator": "XLI",
-          "benchmark": "^GSPC",
-          "method": "zscore_divergence",
-          "severity": 0.58,
-          "direction": "positive",
-          "description": "工业板块的Z-score(0.30)高于基准高于应有的水平(-1.43)，分歧+1.73σ",
-          "current_value": 0.3012,
-          "expected_value": -1.4269,
-          "detail": "当前值在MA5之下方（向下），MA10之上方（向上），MA20之上方（向上），MA60之上方（向下）；均线纠结。"
-        },
-        {
-          "indicator": "XLF",
-          "benchmark": "^GSPC",
-          "method": "zscore_divergence",
-          "severity": 0.53,
-          "direction": "positive",
-          "description": "金融板块的Z-score(0.17)高于基准高于应有的水平(-1.43)，分歧+1.60σ",
-          "current_value": 0.1718,
-          "expected_value": -1.4269,
-          "detail": "当前值在MA5之下方（向下），MA10之下方（向上），MA20之下方（向下），MA60之上方（向下）；短中期空头排列。"
+          "description": "消费板块的Z-score(-0.23)高于基准高于应有的水平(-2.28)，分歧+2.05σ",
+          "current_value": -0.2294,
+          "expected_value": -2.279,
+          "detail": "当前值在MA5之下方（向下），MA10之下方（向上），MA20之下方（向下），MA60之下方（向上）；均线纠结。"
         }
       ]
     },
@@ -345,11 +393,35 @@
         "method": "correlation_drift",
         "severity": 1.0,
         "direction": "positive",
-        "description": "中美国债利差与沪深300的正相关关系正在断裂：历史平均相关0.07，近期0.36，漂移+0.29",
+        "description": "中美国债利差与沪深300的正相关关系正在断裂：历史平均相关0.07，近期0.49，漂移+0.43",
         "group": "国内指标",
-        "current_value": 0.3595,
-        "expected_value": 0.0662,
-        "detail": "当前值在MA5之上方（向上），MA10之上方（向下），MA20之上方（向下），MA60之上方（向下）；均线纠结。"
+        "current_value": 0.4941,
+        "expected_value": 0.0683,
+        "detail": "当前值在MA5之上方（向上），MA10之上方（向下），MA20之上方（向上），MA60之上方（向下）；均线纠结。"
+      },
+      {
+        "indicator": "中国国债收益率10年",
+        "benchmark": "ETF_510300",
+        "method": "zscore_divergence",
+        "severity": 1.0,
+        "direction": "negative",
+        "description": "中国10Y国债收益率的Z-score(-2.19)低于基准低于应有的水平(-0.84)，分歧-3.02σ",
+        "group": "国内指标",
+        "current_value": -2.1854,
+        "expected_value": -0.838,
+        "detail": "当前值在MA5之下方（向下），MA10之下方（向下），MA20之下方（向下），MA60之下方（向下）；短中期空头排列。"
+      },
+      {
+        "indicator": "QQQ",
+        "benchmark": "^GSPC",
+        "method": "regression_residual",
+        "severity": 1.0,
+        "direction": "positive",
+        "description": "纳斯达克100(科技)当前水平偏高于基准应有的预测值，残差15.39（阈值7.22）",
+        "group": "美股内部",
+        "current_value": 15.5658,
+        "expected_value": 0.1718,
+        "detail": "当前值在MA5之下方（向下），MA10之下方（向上），MA20之下方（向下），MA60之下方（向下）；均线纠结。"
       },
       {
         "indicator": "^TNX",
@@ -369,11 +441,35 @@
         "method": "correlation_drift",
         "severity": 1.0,
         "direction": "positive",
-        "description": "日经225与标普500的正相关关系正在断裂：历史平均相关0.10，近期0.65，漂移+0.55",
+        "description": "日经225与标普500的正相关关系正在断裂：历史平均相关0.10，近期0.58，漂移+0.48",
         "group": "美股内部",
-        "current_value": 0.6531,
+        "current_value": 0.58,
         "expected_value": 0.1,
         "detail": "当前值在MA5之下方（向下），MA10之下方（向上），MA20之下方（向下），MA60之下方（向下）；均线纠结。"
+      },
+      {
+        "indicator": "^N225",
+        "benchmark": "^GSPC",
+        "method": "regression_residual",
+        "severity": 1.0,
+        "direction": "positive",
+        "description": "日经225当前水平偏高于基准应有的预测值，残差3374.25（阈值1261.90）",
+        "group": "美股内部",
+        "current_value": 3376.6653,
+        "expected_value": 2.4136,
+        "detail": "当前值在MA5之下方（向下），MA10之下方（向上），MA20之下方（向下），MA60之下方（向下）；均线纠结。"
+      },
+      {
+        "indicator": "XLF",
+        "benchmark": "^GSPC",
+        "method": "regression_residual",
+        "severity": 1.0,
+        "direction": "negative",
+        "description": "金融板块当前水平偏低于基准应有的预测值，残差-1.76（阈值1.08）",
+        "group": "行业轮动",
+        "current_value": -1.7663,
+        "expected_value": -0.0055,
+        "detail": "当前值在MA5之下方（向下），MA10之下方（向上），MA20之下方（向下），MA60之下方（向下）；短中期空头排列。"
       },
       {
         "indicator": "XLV",
@@ -381,11 +477,23 @@
         "method": "correlation_drift",
         "severity": 1.0,
         "direction": "negative",
-        "description": "医药板块与标普500的正相关关系正在断裂：历史平均相关0.75，近期0.20，漂移-0.55",
+        "description": "医药板块与标普500的正相关关系正在断裂：历史平均相关0.75，近期0.30，漂移-0.45",
         "group": "行业轮动",
-        "current_value": 0.2017,
-        "expected_value": 0.7479,
-        "detail": "当前值在MA5之下方（向上），MA10之上方（向上），MA20之下方（向下），MA60之上方（向上）；均线纠结。"
+        "current_value": 0.2957,
+        "expected_value": 0.7478,
+        "detail": "当前值在MA5之下方（向上），MA10之下方（向上），MA20之下方（向下），MA60之上方（向上）；均线纠结。"
+      },
+      {
+        "indicator": "XLY",
+        "benchmark": "^GSPC",
+        "method": "regression_residual",
+        "severity": 1.0,
+        "direction": "negative",
+        "description": "消费板块当前水平偏低于基准应有的预测值，残差-4.11（阈值2.05）",
+        "group": "行业轮动",
+        "current_value": -4.1564,
+        "expected_value": -0.0459,
+        "detail": "当前值在MA5之下方（向下），MA10之下方（向上），MA20之下方（向下），MA60之下方（向上）；均线纠结。"
       },
       {
         "indicator": "GC",
@@ -397,7 +505,7 @@
         "group": "汇率商品",
         "current_value": -1.3184,
         "expected_value": -2.279,
-        "detail": "当前值在MA5之下方（向上），MA10之下方（向上），MA20之下方（向下），MA60之下方（向下）；均线纠结。"
+        "detail": "当前值在MA5之下方（向上），MA10之上方（向上），MA20之上方（向下），MA60之下方（向下）；均线纠结。"
       },
       {
         "indicator": "US_Tech",
@@ -407,8 +515,8 @@
         "direction": "positive",
         "description": "美国科技与QQQ的正相关关系正在断裂：历史平均相关0.96，近期0.99，漂移+0.04",
         "group": "全球板块",
-        "current_value": 0.9928,
-        "expected_value": 0.9553,
+        "current_value": 0.9931,
+        "expected_value": 0.9554,
         "detail": "当前值在MA5之下方（向下），MA10之下方（向上），MA20之下方（向下），MA60之下方（向下）；短中期空头排列。"
       },
       {
@@ -419,9 +527,9 @@
         "direction": "positive",
         "description": "欧洲科技与美国科技的正相关关系正在断裂：历史平均相关0.36，近期0.69，漂移+0.33",
         "group": "全球板块",
-        "current_value": 0.6869,
-        "expected_value": 0.3604,
-        "detail": "当前值在MA5之上方（向下），MA10之上方（向上），MA20之下方（向下），MA60之下方（向下）；均线纠结。"
+        "current_value": 0.6876,
+        "expected_value": 0.3599,
+        "detail": "当前值在MA5之下方（向下），MA10之下方（向上），MA20之下方（向下），MA60之下方（向下）；短中期空头排列。"
       },
       {
         "indicator": "Europe_Financial",
@@ -429,11 +537,11 @@
         "method": "correlation_drift",
         "severity": 1.0,
         "direction": "positive",
-        "description": "欧洲金融与美国金融的正相关关系正在断裂：历史平均相关-0.16，近期0.45，漂移+0.62",
+        "description": "欧洲金融与美国金融的正相关关系正在断裂：历史平均相关-0.16，近期0.45，漂移+0.61",
         "group": "全球板块",
-        "current_value": 0.4536,
-        "expected_value": -0.1621,
-        "detail": "当前值在MA5之下方（向上），MA10之上方（向上），MA20之上方（向上），MA60之下方（向上）；均线纠结。"
+        "current_value": 0.4504,
+        "expected_value": -0.1623,
+        "detail": "当前值在MA5之下方（向下），MA10之下方（向上），MA20之下方（向下），MA60之下方（向下）；均线纠结。"
       },
       {
         "indicator": "Shibor 1M",
@@ -450,50 +558,74 @@
       {
         "indicator": "中国国债收益率10年",
         "benchmark": "ETF_510300",
-        "method": "zscore_divergence",
-        "severity": 0.96,
-        "direction": "negative",
-        "description": "中国10Y国债收益率的Z-score(-2.01)低于基准低于应有的水平(-0.87)，分歧-2.88σ",
-        "group": "国内指标",
-        "current_value": -2.0129,
-        "expected_value": -0.8711,
-        "detail": "当前值在MA5之下方（向下），MA10之下方（向下），MA20之下方（向下），MA60之下方（向下）；短中期空头排列。"
-      },
-      {
-        "indicator": "XLI",
-        "benchmark": "^GSPC",
         "method": "regression_residual",
-        "severity": 0.94,
-        "direction": "positive",
-        "description": "工业板块当前水平偏高于基准应有的预测值，残差3.81（阈值2.69）",
-        "group": "行业轮动",
-        "current_value": 3.8207,
-        "expected_value": 0.0127,
-        "detail": "当前值在MA5之下方（向下），MA10之上方（向上），MA20之上方（向上），MA60之上方（向下）；均线纠结。"
+        "severity": 0.97,
+        "direction": "negative",
+        "description": "中国10Y国债收益率当前水平偏低于基准应有的预测值，残差-0.06（阈值0.04）",
+        "group": "国内指标",
+        "current_value": -0.074,
+        "expected_value": -0.0142,
+        "detail": "当前值在MA5之下方（向下），MA10之下方（向下），MA20之下方（向下），MA60之下方（向下）；短中期空头排列。"
       },
       {
         "indicator": "VNQ",
         "benchmark": "^GSPC",
         "method": "zscore_divergence",
-        "severity": 0.87,
+        "severity": 0.9,
         "direction": "positive",
-        "description": "REITs(房地产)的Z-score(1.17)高于基准高于应有的水平(-1.43)，分歧+2.60σ",
+        "description": "REITs(房地产)的Z-score(0.43)高于基准高于应有的水平(-2.28)，分歧+2.71σ",
         "group": "美股内部",
-        "current_value": 1.1724,
-        "expected_value": -1.4269,
-        "detail": "当前值在MA5之上方（向上），MA10之上方（向上），MA20之上方（向下），MA60之上方（向上）；短中期多头排列。"
+        "current_value": 0.4291,
+        "expected_value": -2.279,
+        "detail": "当前值在MA5之下方（向上），MA10之下方（向上），MA20之下方（向下），MA60之上方（向上）；均线纠结。"
       },
       {
-        "indicator": "^HSI",
+        "indicator": "XLV",
         "benchmark": "^GSPC",
+        "method": "regression_residual",
+        "severity": 0.85,
+        "direction": "negative",
+        "description": "医药板块当前水平偏低于基准应有的预测值，残差-4.44（阈值3.48）",
+        "group": "行业轮动",
+        "current_value": -4.308,
+        "expected_value": 0.1367,
+        "detail": "当前值在MA5之下方（向上），MA10之下方（向上），MA20之下方（向下），MA60之上方（向上）；均线纠结。"
+      },
+      {
+        "indicator": "XLV",
+        "benchmark": "^GSPC",
+        "method": "zscore_divergence",
+        "severity": 0.82,
+        "direction": "positive",
+        "description": "医药板块的Z-score(0.17)高于基准高于应有的水平(-2.28)，分歧+2.45σ",
+        "group": "行业轮动",
+        "current_value": 0.1735,
+        "expected_value": -2.279,
+        "detail": "当前值在MA5之下方（向上），MA10之下方（向上），MA20之下方（向下），MA60之上方（向上）；均线纠结。"
+      },
+      {
+        "indicator": "Europe_Industrials",
+        "benchmark": "US_Industrials",
         "method": "correlation_drift",
         "severity": 0.8,
         "direction": "positive",
-        "description": "恒生指数与标普500的正相关关系正在断裂：历史平均相关0.15，近期0.45，漂移+0.30",
-        "group": "中美联动",
-        "current_value": 0.4529,
-        "expected_value": 0.1485,
-        "detail": "当前值在MA5之上方（向下），MA10之下方（向上），MA20之下方（向下），MA60之下方（向下）；均线纠结。"
+        "description": "欧洲工业与美国工业的正相关关系正在断裂：历史平均相关0.39，近期0.71，漂移+0.32",
+        "group": "全球板块",
+        "current_value": 0.706,
+        "expected_value": 0.3889,
+        "detail": "当前值在MA5之下方（向下），MA10之下方（向下），MA20之下方（向下），MA60之上方（向上）；均线纠结。"
+      },
+      {
+        "indicator": "XLE",
+        "benchmark": "^GSPC",
+        "method": "regression_residual",
+        "severity": 0.79,
+        "direction": "positive",
+        "description": "能源板块当前水平偏高于基准应有的预测值，残差2.44（阈值2.05）",
+        "group": "行业轮动",
+        "current_value": 2.4962,
+        "expected_value": 0.0537,
+        "detail": "当前值在MA5之下方（向下），MA10之下方（向上），MA20之下方（向上），MA60之下方（向下）；均线纠结。"
       },
       {
         "indicator": "CNY=X",
@@ -508,28 +640,40 @@
         "detail": "当前值在MA5之下方（向上），MA10之上方（平缓），MA20之上方（平缓），MA60之下方（平缓）；均线纠结。"
       },
       {
-        "indicator": "中国国债收益率10年",
-        "benchmark": "ETF_510300",
-        "method": "regression_residual",
+        "indicator": "Europe_Industrials",
+        "benchmark": "US_Industrials",
+        "method": "zscore_divergence",
         "severity": 0.76,
-        "direction": "negative",
-        "description": "中国10Y国债收益率当前水平偏低于基准应有的预测值，残差-0.05（阈值0.04）",
-        "group": "国内指标",
-        "current_value": -0.0587,
-        "expected_value": -0.0137,
-        "detail": "当前值在MA5之下方（向下），MA10之下方（向下），MA20之下方（向下），MA60之下方（向下）；短中期空头排列。"
+        "direction": "positive",
+        "description": "欧洲工业的Z-score(0.56)高于基准高于应有的水平(-1.71)，分歧+2.27σ",
+        "group": "全球板块",
+        "current_value": 0.5565,
+        "expected_value": -1.7087,
+        "detail": "当前值在MA5之下方（向下），MA10之下方（向下），MA20之下方（向下），MA60之上方（向上）；均线纠结。"
       },
       {
-        "indicator": "XLV",
+        "indicator": "^HSI",
         "benchmark": "^GSPC",
-        "method": "zscore_divergence",
+        "method": "correlation_drift",
         "severity": 0.73,
         "direction": "positive",
-        "description": "医药板块的Z-score(0.76)高于基准高于应有的水平(-1.43)，分歧+2.19σ",
+        "description": "恒生指数与标普500的正相关关系正在断裂：历史平均相关0.15，近期0.43，漂移+0.28",
+        "group": "中美联动",
+        "current_value": 0.4285,
+        "expected_value": 0.1484,
+        "detail": "当前值在MA5之下方（向下），MA10之下方（向上），MA20之下方（向下），MA60之下方（向下）；短中期空头排列。"
+      },
+      {
+        "indicator": "XLY",
+        "benchmark": "^GSPC",
+        "method": "zscore_divergence",
+        "severity": 0.68,
+        "direction": "positive",
+        "description": "消费板块的Z-score(-0.23)高于基准高于应有的水平(-2.28)，分歧+2.05σ",
         "group": "行业轮动",
-        "current_value": 0.7584,
-        "expected_value": -1.4269,
-        "detail": "当前值在MA5之下方（向上），MA10之上方（向上），MA20之下方（向下），MA60之上方（向上）；均线纠结。"
+        "current_value": -0.2294,
+        "expected_value": -2.279,
+        "detail": "当前值在MA5之下方（向下），MA10之下方（向上），MA20之下方（向下），MA60之下方（向上）；均线纠结。"
       },
       {
         "indicator": "CNY=X",
@@ -544,30 +688,6 @@
         "detail": "当前值在MA5之下方（向上），MA10之上方（平缓），MA20之上方（平缓），MA60之下方（平缓）；均线纠结。"
       },
       {
-        "indicator": "XLY",
-        "benchmark": "^GSPC",
-        "method": "zscore_divergence",
-        "severity": 0.61,
-        "direction": "positive",
-        "description": "消费板块的Z-score(0.39)高于基准高于应有的水平(-1.43)，分歧+1.82σ",
-        "group": "行业轮动",
-        "current_value": 0.39,
-        "expected_value": -1.4269,
-        "detail": "当前值在MA5之下方（向下），MA10之下方（向上），MA20之下方（向下），MA60之上方（向上）；均线纠结。"
-      },
-      {
-        "indicator": "XLI",
-        "benchmark": "^GSPC",
-        "method": "zscore_divergence",
-        "severity": 0.58,
-        "direction": "positive",
-        "description": "工业板块的Z-score(0.30)高于基准高于应有的水平(-1.43)，分歧+1.73σ",
-        "group": "行业轮动",
-        "current_value": 0.3012,
-        "expected_value": -1.4269,
-        "detail": "当前值在MA5之下方（向下），MA10之上方（向上），MA20之上方（向上），MA60之上方（向下）；均线纠结。"
-      },
-      {
         "indicator": "CNY=X",
         "benchmark": "^RUT",
         "method": "zscore_divergence",
@@ -576,54 +696,37 @@
         "description": "人民币汇率的Z-score(-0.45)高于基准高于应有的水平(-2.07)，分歧+1.63σ",
         "group": "中美联动",
         "current_value": -0.4464,
-        "expected_value": -2.0746,
+        "expected_value": -2.0745,
         "detail": "当前值在MA5之下方（向上），MA10之上方（平缓），MA20之上方（平缓），MA60之下方（平缓）；均线纠结。"
-      },
-      {
-        "indicator": "XLF",
-        "benchmark": "^GSPC",
-        "method": "zscore_divergence",
-        "severity": 0.53,
-        "direction": "positive",
-        "description": "金融板块的Z-score(0.17)高于基准高于应有的水平(-1.43)，分歧+1.60σ",
-        "group": "行业轮动",
-        "current_value": 0.1718,
-        "expected_value": -1.4269,
-        "detail": "当前值在MA5之下方（向下），MA10之下方（向上），MA20之下方（向下），MA60之上方（向下）；短中期空头排列。"
-      },
-      {
-        "indicator": "Europe_Healthcare",
-        "benchmark": "US_Healthcare",
-        "method": "zscore_divergence",
-        "severity": 0.52,
-        "direction": "negative",
-        "description": "欧洲医药的Z-score(-0.80)低于基准低于应有的水平(0.76)，分歧-1.56σ",
-        "group": "全球板块",
-        "current_value": -0.7972,
-        "expected_value": 0.7584,
-        "detail": "当前值在MA5之上方（向上），MA10之上方（向上），MA20之上方（向下），MA60之下方（向下）；短中期多头排列。"
       }
     ],
     "top_divergences": [
-      "中美国债利差与沪深300的正相关关系正在断裂：历史平均相关0.07，近期0.36，漂移+0.29",
+      "中美国债利差与沪深300的正相关关系正在断裂：历史平均相关0.07，近期0.49，漂移+0.43",
+      "中国10Y国债收益率的Z-score(-2.19)低于基准低于应有的水平(-0.84)，分歧-3.02σ",
+      "纳斯达克100(科技)当前水平偏高于基准应有的预测值，残差15.39（阈值7.22）",
       "美国10年期国债收益率的Z-score(-0.98)低于基准低于应有的水平(-2.28)，分歧-3.26σ",
-      "日经225与标普500的正相关关系正在断裂：历史平均相关0.10，近期0.65，漂移+0.55",
-      "医药板块与标普500的正相关关系正在断裂：历史平均相关0.75，近期0.20，漂移-0.55",
+      "日经225与标普500的正相关关系正在断裂：历史平均相关0.10，近期0.58，漂移+0.48",
+      "日经225当前水平偏高于基准应有的预测值，残差3374.25（阈值1261.90）",
+      "金融板块当前水平偏低于基准应有的预测值，残差-1.76（阈值1.08）",
+      "医药板块与标普500的正相关关系正在断裂：历史平均相关0.75，近期0.30，漂移-0.45",
+      "消费板块当前水平偏低于基准应有的预测值，残差-4.11（阈值2.05）",
       "黄金价格的Z-score(-1.32)低于基准低于应有的水平(-2.28)，分歧-3.60σ",
       "美国科技与QQQ的正相关关系正在断裂：历史平均相关0.96，近期0.99，漂移+0.04",
       "欧洲科技与美国科技的正相关关系正在断裂：历史平均相关0.36，近期0.69，漂移+0.33",
-      "欧洲金融与美国金融的正相关关系正在断裂：历史平均相关-0.16，近期0.45，漂移+0.62",
+      "欧洲金融与美国金融的正相关关系正在断裂：历史平均相关-0.16，近期0.45，漂移+0.61",
       "Shibor 1M的Z-score(-1.49)低于基准低于应有的水平(-1.46)，分歧-2.95σ",
-      "中国10Y国债收益率的Z-score(-2.01)低于基准低于应有的水平(-0.87)，分歧-2.88σ",
-      "工业板块当前水平偏高于基准应有的预测值，残差3.81（阈值2.69）",
-      "REITs(房地产)的Z-score(1.17)高于基准高于应有的水平(-1.43)，分歧+2.60σ",
-      "恒生指数与标普500的正相关关系正在断裂：历史平均相关0.15，近期0.45，漂移+0.30",
+      "中国10Y国债收益率当前水平偏低于基准应有的预测值，残差-0.06（阈值0.04）",
+      "REITs(房地产)的Z-score(0.43)高于基准高于应有的水平(-2.28)，分歧+2.71σ",
+      "医药板块当前水平偏低于基准应有的预测值，残差-4.44（阈值3.48）",
+      "医药板块的Z-score(0.17)高于基准高于应有的水平(-2.28)，分歧+2.45σ",
+      "欧洲工业与美国工业的正相关关系正在断裂：历史平均相关0.39，近期0.71，漂移+0.32",
+      "能源板块当前水平偏高于基准应有的预测值，残差2.44（阈值2.05）",
       "人民币汇率与标普500的正相关关系正在断裂：历史平均相关0.00，近期0.31，漂移+0.31",
-      "中国10Y国债收益率当前水平偏低于基准应有的预测值，残差-0.05（阈值0.04）",
-      "医药板块的Z-score(0.76)高于基准高于应有的水平(-1.43)，分歧+2.19σ",
+      "欧洲工业的Z-score(0.56)高于基准高于应有的水平(-1.71)，分歧+2.27σ",
+      "恒生指数与标普500的正相关关系正在断裂：历史平均相关0.15，近期0.43，漂移+0.28",
+      "消费板块的Z-score(-0.23)高于基准高于应有的水平(-2.28)，分歧+2.05σ",
       "人民币汇率的Z-score(-0.45)高于基准高于应有的水平(-2.28)，分歧+1.83σ",
-      "消费板块的Z-score(0.39)高于基准高于应有的水平(-1.43)，分歧+1.82σ",
-      "工业板块的Z-score(0.30)高于基准高于应有的水平(-1.43)，分歧+1.73σ"
+      "人民币汇率的Z-score(-0.45)高于基准高于应有的水平(-2.07)，分歧+1.63σ"
     ]
   }
 }
