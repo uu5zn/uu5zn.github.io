@@ -3,34 +3,34 @@
 > 国际市场视角下的 A 股市场全景看板：每日 A 股新闻分类摘要、5 日宏观叙事、融资余额与两融、中美联动、股债利差、流动性、油金比、风险环境、涨幅分布、主升概念、TDX 综合分析、AI 分析与 ETF 申赎分析。全站为静态文件，所有内容可直接 HTTP GET，无需 JavaScript。
 
 - 站点根地址: https://uu5zn.github.io/
-- 最新数据日期: 2026-12-07
+- 最新数据日期: 2026-12-24
 - 数据清单（JSON）: https://uu5zn.github.io/data/manifest.json
 - 全文合并（所有文本报告 + JSON）: https://uu5zn.github.io/llms-full.txt
-- 构建时间: 2026-12-24T02:36:05.329Z
+- 构建时间: 2026-12-24T02:36:27.270Z
 
 ## 结构化数据（优先读取）
 
-- [市场分析结果（结构化 JSON）](https://uu5zn.github.io/output/%E5%B8%82%E5%9C%BA%E5%88%86%E6%9E%90%E7%BB%93%E6%9E%9C.json): insights（核心洞察）、detailed_output（7 个指标文字解读）、ai_insights（评分与配置建议）、divergence_analysis（偏离信号）。数据日期取自 ai_insights.timestamp。（数据日期 2026-12-07）。字段: insights, detailed_output, ai_insights, divergence_analysis
-- [执行报告（管线日志 JSON）](https://uu5zn.github.io/output/%E6%89%A7%E8%A1%8C%E6%8A%A5%E5%91%8A.json): 数据管线任务执行日志（tasks/errors/warnings/charts/market_signals），洞察字段与 市场分析结果.json 部分重复。数据日期取自 start_time。（数据日期 2026-12-07）。字段: start_time, end_time, tasks, errors, warnings, charts, insights, market_signals, detailed_output, ai_insights, divergence_analysis, duration
+- [市场分析结果（结构化 JSON）](https://uu5zn.github.io/output/%E5%B8%82%E5%9C%BA%E5%88%86%E6%9E%90%E7%BB%93%E6%9E%9C.json): insights（核心洞察）、detailed_output（7 个指标文字解读）、ai_insights（评分与配置建议）、divergence_analysis（偏离信号）。数据日期取自 ai_insights.timestamp。（数据日期 2026-12-24）。字段: insights, detailed_output, ai_insights, divergence_analysis
+- [执行报告（管线日志 JSON）](https://uu5zn.github.io/output/%E6%89%A7%E8%A1%8C%E6%8A%A5%E5%91%8A.json): 数据管线任务执行日志（tasks/errors/warnings/charts/market_signals），洞察字段与 市场分析结果.json 部分重复。数据日期取自 start_time。（数据日期 2026-12-24）。字段: start_time, end_time, tasks, errors, warnings, charts, insights, market_signals, detailed_output, ai_insights, divergence_analysis, duration
 
 ## 日报
 
-- [今日 A 股新闻分类摘要](https://uu5zn.github.io/today_report.md): 当日 A 股新闻按政策、行业、地缘、流动性等分类汇总。（数据日期 2026-12-07）
-- [A 股市场情绪分析报告（最近 5 日）](https://uu5zn.github.io/5day_report.md): 近 5 日宏观叙事焦点、行业映射、交易警示与宏观叙事演化。（数据日期 2026-12-07）
+- [今日 A 股新闻分类摘要](https://uu5zn.github.io/today_report.md): 当日 A 股新闻按政策、行业、地缘、流动性等分类汇总。（数据日期 2026-12-24）
+- [A 股市场情绪分析报告（最近 5 日）](https://uu5zn.github.io/5day_report.md): 近 5 日宏观叙事焦点、行业映射、交易警示与宏观叙事演化。（数据日期 2026-12-24）
 
 ## 市场分析
 
-- [每日市场分析报告（Markdown 版）](https://uu5zn.github.io/output/%E5%B8%82%E5%9C%BA%E5%88%86%E6%9E%90%E6%8A%A5%E5%91%8A.md): 每日市场分析的文字/Markdown 版本，内容与 市场分析结果.json 对应。（数据日期 2026-12-07）
+- [每日市场分析报告（Markdown 版）](https://uu5zn.github.io/output/%E5%B8%82%E5%9C%BA%E5%88%86%E6%9E%90%E6%8A%A5%E5%91%8A.md): 每日市场分析的文字/Markdown 版本，内容与 市场分析结果.json 对应。（数据日期 2026-12-24）
 
 ## 深度报告
 
-- [市场观察日报（涨幅分布）](https://uu5zn.github.io/output/1-%E6%B6%A8%E5%B9%85%E5%88%86%E5%B8%83%E6%8A%A5.md): 个股数量分布矩阵、60日涨幅分布、价格分位数分布、成交额集中度与价格指数。（数据日期 2026-12-07）
-- [主升概念分析报告](https://uu5zn.github.io/output/2-%E4%B8%BB%E5%8D%87%E6%A6%82%E5%BF%B5%E6%8A%A5.md): 当前热门行业与概念、概念热度分布、概念轮动甘特图与市场情绪。（数据日期 2026-12-07）
-- [TDX 综合分析报告](https://uu5zn.github.io/output/5-TDX%E7%BB%BC%E5%90%88%E5%88%86%E6%9E%90%E6%8A%A5.md): 通达信板块与个股聚类、行业热度综合分析。（数据日期 2026-12-07）
-- [AI 分析摘要](https://uu5zn.github.io/output/3-ai_analysis_summary.md): AI 对全市场指标与板块数据的综合摘要。（数据日期 2026-12-07）
-- [走势 AI 分析报告](https://uu5zn.github.io/output/3-%E8%B5%B0%E5%8A%BFAI%E5%88%86%E6%9E%90%E6%8A%A5.md): 带市场指标图表的 AI 走势分析。（数据日期 2026-12-07）
-- [合并解读报告](https://uu5zn.github.io/output/4-%E5%90%88%E5%B9%B6%E8%A7%A3%E8%AF%BB.md): 多源趋势与指标的合并解读。（数据日期 2026-12-07）
-- [ETF 申赎分析报告](https://uu5zn.github.io/output/etf_report.md): ETF 份额申赎、规模结构、净申购率与份额-指数对照（数据期为一段区间）。（数据日期 2026-12-03，早于最新数据日期 2026-12-07，落后 4 天）
+- [市场观察日报（涨幅分布）](https://uu5zn.github.io/output/1-%E6%B6%A8%E5%B9%85%E5%88%86%E5%B8%83%E6%8A%A5.md): 个股数量分布矩阵、60日涨幅分布、价格分位数分布、成交额集中度与价格指数。（数据日期 2026-12-07，早于最新数据日期 2026-12-24，落后 17 天）
+- [主升概念分析报告](https://uu5zn.github.io/output/2-%E4%B8%BB%E5%8D%87%E6%A6%82%E5%BF%B5%E6%8A%A5.md): 当前热门行业与概念、概念热度分布、概念轮动甘特图与市场情绪。（数据日期 2026-12-07，早于最新数据日期 2026-12-24，落后 17 天）
+- [TDX 综合分析报告](https://uu5zn.github.io/output/5-TDX%E7%BB%BC%E5%90%88%E5%88%86%E6%9E%90%E6%8A%A5.md): 通达信板块与个股聚类、行业热度综合分析。（数据日期 2026-12-07，早于最新数据日期 2026-12-24，落后 17 天）
+- [AI 分析摘要](https://uu5zn.github.io/output/3-ai_analysis_summary.md): AI 对全市场指标与板块数据的综合摘要。（数据日期 2026-12-07，早于最新数据日期 2026-12-24，落后 17 天）
+- [走势 AI 分析报告](https://uu5zn.github.io/output/3-%E8%B5%B0%E5%8A%BFAI%E5%88%86%E6%9E%90%E6%8A%A5.md): 带市场指标图表的 AI 走势分析。（数据日期 2026-12-07，早于最新数据日期 2026-12-24，落后 17 天）
+- [合并解读报告](https://uu5zn.github.io/output/4-%E5%90%88%E5%B9%B6%E8%A7%A3%E8%AF%BB.md): 多源趋势与指标的合并解读。（数据日期 2026-12-07，早于最新数据日期 2026-12-24，落后 17 天）
+- [ETF 申赎分析报告](https://uu5zn.github.io/output/etf_report.md): ETF 份额申赎、规模结构、净申购率与份额-指数对照（数据期为一段区间）。（数据日期 2026-12-03，早于最新数据日期 2026-12-24，落后 21 天）
 
 ## 说明文档
 
@@ -39,21 +39,21 @@
 
 ## HTML 页面（静态渲染）
 
-- [风向日报 - A股市场情绪分析 | 融资余额、两融轮动与宏观风向标](https://uu5zn.github.io/)（数据日期 2026-12-07）
-- [融资余额 | 风向日报](https://uu5zn.github.io/financing-balance/)（数据日期 2026-12-07）
-- [中美联动 | 风向日报](https://uu5zn.github.io/china-us-linkage/)（数据日期 2026-12-07）
-- [股债利差 | 风向日报](https://uu5zn.github.io/stock-bond-spread/)（数据日期 2026-12-07）
-- [流动性 | 风向日报](https://uu5zn.github.io/liquidity/)（数据日期 2026-12-07）
-- [油金比与国债 | 风向日报](https://uu5zn.github.io/oil-gold-ratio/)（数据日期 2026-12-07）
-- [市场分析 | 风向日报](https://uu5zn.github.io/market-analysis/)（数据日期 2026-12-07）
-- [涨幅分布 | 风向日报](https://uu5zn.github.io/depth-zf/)（数据日期 2026-12-07）
-- [主升概念 | 风向日报](https://uu5zn.github.io/depth-zs/)（数据日期 2026-12-07）
-- [TDX综合分析 | 风向日报](https://uu5zn.github.io/depth-tdx/)（数据日期 2026-12-07）
-- [AI分析摘要 | 风向日报](https://uu5zn.github.io/depth-ai/)（数据日期 2026-12-07）
-- [指标AI分析 | 风向日报](https://uu5zn.github.io/depth-zsai/)（数据日期 2026-12-07）
-- [合并解读 | 风向日报](https://uu5zn.github.io/depth-hb/)（数据日期 2026-12-07）
+- [风向日报 - A股市场情绪分析 | 融资余额、两融轮动与宏观风向标](https://uu5zn.github.io/)（数据日期 2026-12-24）
+- [融资余额 | 风向日报](https://uu5zn.github.io/financing-balance/)（数据日期 2026-12-24）
+- [中美联动 | 风向日报](https://uu5zn.github.io/china-us-linkage/)（数据日期 2026-12-24）
+- [股债利差 | 风向日报](https://uu5zn.github.io/stock-bond-spread/)（数据日期 2026-12-24）
+- [流动性 | 风向日报](https://uu5zn.github.io/liquidity/)（数据日期 2026-12-24）
+- [油金比与国债 | 风向日报](https://uu5zn.github.io/oil-gold-ratio/)（数据日期 2026-12-24）
+- [市场分析 | 风向日报](https://uu5zn.github.io/market-analysis/)（数据日期 2026-12-24）
+- [涨幅分布 | 风向日报](https://uu5zn.github.io/depth-zf/) ⚠️ 数据日期 2026-12-07，非最新
+- [主升概念 | 风向日报](https://uu5zn.github.io/depth-zs/) ⚠️ 数据日期 2026-12-07，非最新
+- [TDX综合分析 | 风向日报](https://uu5zn.github.io/depth-tdx/) ⚠️ 数据日期 2026-12-07，非最新
+- [AI分析摘要 | 风向日报](https://uu5zn.github.io/depth-ai/) ⚠️ 数据日期 2026-12-07，非最新
+- [指标AI分析 | 风向日报](https://uu5zn.github.io/depth-zsai/) ⚠️ 数据日期 2026-12-07，非最新
+- [合并解读 | 风向日报](https://uu5zn.github.io/depth-hb/) ⚠️ 数据日期 2026-12-07，非最新
 - [ETF申赎分析 | 风向日报](https://uu5zn.github.io/depth-etf/) ⚠️ 数据日期 2026-12-03，非最新
-- [风险环境 | 风向日报](https://uu5zn.github.io/risk-environment/)（数据日期 2026-12-07）
+- [风险环境 | 风向日报](https://uu5zn.github.io/risk-environment/)（数据日期 2026-12-24）
 
 ## 图表文件（仅供人眼查看）
 
