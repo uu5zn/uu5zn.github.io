@@ -4,7 +4,8 @@
   "description": "风向日报 - 动态市场分析",
   "main": "index.html",
   "scripts": {
-    "prerender": "node scripts/prerender.js"
+    "build": "node scripts/build_site.js",
+    "prerender": "node scripts/build_site.js"
   },
   "dependencies": {
     "marked": "^14.1.0"

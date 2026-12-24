@@ -1,80 +1,86 @@
-name: 同步两个私有仓库内容
+name: 同步数据源并重建静态站点
+
+# 数据流（单一发布入口）：
+#   uu5zn/rss      ──► today_report.md / 5day_report.md（本工作流同步）
+#   uu5zn/analyse  ──► output/市场分析报告.md、市场分析结果.json、执行报告.json、宏观图表（本工作流同步）
+#   D:/A/显示      ──► output/ 下日报/ETF/TDX 报告与图表、index.md（GitHub Data API 直传 main，
+#                      上传成功后派发 repository_dispatch: data-updated，触发本工作流重建页面）
+# 页面 HTML、manifest、llms.txt、sitemap.xml 只由本工作流里的 npm run build 生成，不允许其他链路直写。
 
 on:
   schedule:
-    - cron: '0 22 * * 1-5' 
+    - cron: '0 22 * * 1-5'
     - cron: '0 9 * * *'
   workflow_dispatch:
+  repository_dispatch:
+    types: [data-updated]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pages-build-sync
+  cancel-in-progress: false
 
 jobs:
   sync-repositories:
     runs-on: ubuntu-latest
-    
     steps:
     - name: 检出 Pages 仓库
       uses: actions/checkout@v4
       with:
         token: ${{ secrets.PAT_TOKEN }}
-    
-    - name: 克隆第一个私有仓库 rss
+
+    - name: 克隆私有仓库 rss 与 analyse
       env:
         PAT_TOKEN: ${{ secrets.PAT_TOKEN }}
       run: |
         git clone --depth 1 https://x-access-token:${PAT_TOKEN}@github.com/uu5zn/rss.git /tmp/repo1
-    
-    - name: 克隆第二个私有仓库 analyse
-      env:
-        PAT_TOKEN: ${{ secrets.PAT_TOKEN }}
-      run: |
         git clone --depth 1 https://x-access-token:${PAT_TOKEN}@github.com/uu5zn/analyse.git /tmp/repo2
-    
-    - name: 同步 rss/README.md 到 Pages 根目录
+
+    - name: 同步 rss 日报到 Pages 根目录
       run: |
         cp /tmp/repo1/5day_report.md ./5day_report.md
         cp /tmp/repo1/today_report.md ./today_report.md
-    
-    - name: 同步 analyse/output 到 Pages/output 目录（仅SVG图片）
+
+    - name: 同步 analyse 负责的报告与图表
       run: |
         mkdir -p ./output
-        cp -r /tmp/repo2/output/*.svg ./output/ 2>/dev/null || true
-        cp -r /tmp/repo2/output/*.json ./output/ 2>/dev/null || true
-        cp -r /tmp/repo2/output/*.md ./output/ 2>/dev/null || true
-    
+        # 仅同步 analyse 负责的产物清单，避免把 data_cache/font_test.png 等带入站点，
+        # 也避免未校验的全量 *.json/*.md 覆盖其他生产者的同名文件。
+        for f in 市场分析报告.md 市场分析结果.json 执行报告.json; do
+          if [ -s "/tmp/repo2/output/$f" ]; then
+            cp "/tmp/repo2/output/$f" "./output/$f"
+          else
+            echo "WARN: analyse/output/$f 缺失或为空，跳过"
+          fi
+        done
+        find /tmp/repo2/output -maxdepth 1 -type f -name '*.svg' -exec cp {} ./output/ \;
+        echo "同步 analyse SVG 数量: $(find ./output -maxdepth 1 -type f -name '*.svg' | wc -l)"
+
     - name: 设置 Node.js 环境
       uses: actions/setup-node@v4
       with:
         node-version: '20'
-    
-    - name: 安装依赖并预渲染页面
+        cache: 'npm'
+
+    - name: 安装依赖并构建静态站点
       run: |
-        npm install
-        npm run prerender
-    
-    - name: 更新 Sitemap 最后修改日期
-      run: |
-        TODAY=$(date +%Y-%m-%d)
-        sed -i "s|<lastmod>[0-9]\{4\}-[0-9]\{2\}-[0-9]\{2\}</lastmod>|<lastmod>${TODAY}</lastmod>|g" sitemap.xml
-        echo "Sitemap lastmod 已更新至 ${TODAY}"
-    
-    - name: 检测文件变更
-      id: check-changes
-      run: |
-        if [[ -n $(git status --porcelain) ]]; then
-          echo "changed=true" >> $GITHUB_OUTPUT
-          git status --porcelain > changes.txt
-        else
-          echo "changed=false" >> $GITHUB_OUTPUT
-        fi
-    
-    - name: 提交并推送变更
-      if: steps.check-changes.outputs.changed == 'true'
+        npm ci --no-audit --no-fund
+        npm run build
+
+    - name: 检测、提交并推送变更
       run: |
         git config --local user.email "action@github.com"
         git config --local user.name "GitHub Action"
-        git add .
-        git commit -m "chore: 同步私有仓库更新" -m "$(cat changes.txt)"
-        git push origin main
-    
+        git add -A
+        if git diff --cached --quiet; then
+          echo "没有文件变更，跳过提交"
+          exit 0
+        fi
+        git commit -m "chore: 同步数据源并重建静态站点 $(date -u +%F)"
+        git push origin main || (git pull --rebase origin main && git push origin main)
+
     - name: 清理临时目录
       if: always()
       run: rm -rf /tmp/repo1 /tmp/repo2
