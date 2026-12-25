@@ -27,12 +27,12 @@
     "output/市场分析结果.json": {
       "insights": "数组，元素为 [分类, 文本]；分类含 行业轮动/指数差异/风险环境/中美联动/流动性/股债利差/油金比 及偏离预警条目。",
       "detailed_output": "对象，键为 sector_rotation / index_divergence / risk_regime / china_us_linkage / liquidity_conditions / pe_bond_spread / oil_gold_ratio，值为该指标的文字解读。",
-      "ai_insights": "含 timestamp、cross_indicator_analysis、historical_patterns 与 comprehensive_score（scores: {risk, liquidity, valuation, trend}、comprehensive_score、market_state、recommended_allocation、summary）。",
+      "ai_insights": "含 timestamp、cross_indicator_analysis、historical_patterns 与 comprehensive_score（scores: {risk, liquidity, valuation, trend}、comprehensive_score、market_state、recommended_allocation、summary，以及 score_semantics/effective_weights/data_coverage/confidence/dimension_details/methodology）。评分口径：四个维度均为 0-100 且越高越利好风险资产（risk 为风险环境可控度，越高越安全）；缺失指标时权重按可用维度重新归一化。",
       "divergence_analysis": "含 total_signals、high_severity、medium_severity、low_severity、by_group、top_divergences、signals（元素字段：indicator、benchmark、method、severity、direction、description、group、current_value、expected_value、detail）。"
     },
     "output/执行报告.json": "管线执行日志：start_time、end_time、tasks[]、errors、warnings、charts、market_signals（洞察字段与 市场分析结果.json 部分重复）。"
   },
-  "chart_readability_note": "output/*.svg 为 matplotlib 渲染图，标签被转成 <path> 轮廓（无 <text>/<title>/<desc>），数值不可从 SVG 机读；PNG 同样不可机读。请读取 JSON/Markdown 报告中的数值。",
+  "chart_readability_note": "output/*.svg 为 matplotlib 渲染图：新版图表已注入 <title>/<desc>（图名与说明），但坐标轴标签仍被转成 <path>，数值系列不可从 SVG 机读；旧图可能无 <title>/<desc>。数值请以 JSON/Markdown 报告为准。",
   "datasets": [
     {
       "id": "today-report",

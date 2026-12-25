@@ -394,7 +394,7 @@ ${pageMeta('output/市场分析结果.json')}
 <div class="cards-grid">
   ${statCard('融资余额', liqFin, `状态：${liqStateEmoji} ${liqState}`)}
   ${statCard('Shibor 1M', liqShibor, '银行间流动性指标')}
-  ${statCard('AI 流动性评分', String(scores.liquidity ?? '—'), '0-100')}
+  ${statCard('AI 流动性评分', String(scores.liquidity ?? '—'), '0-100，越高越宽松')}
 </div>
 <div class="grid-2">
   <div class="panel"><h4>🔻 融资余额变化与股汇变化同步趋势</h4><p>展示融资余额与 A 股、汇率变化的联动关系。</p>${imgTag('output/rongziyue_1.svg', '融资余额与股汇变化趋势')}</div>
@@ -428,7 +428,7 @@ ${pageMeta('output/市场分析结果.json')}
 <div class="cards-grid">
   ${statCard('股债利差', spVal, spPct ? `${spPct}分位` : '')}
   ${statCard('历史分位', spPct ? `${spPct}%` : '—', spQuality)}
-  ${statCard('AI 估值评分', String(scores.valuation ?? '—'), '0-100')}
+  ${statCard('AI 估值评分', String(scores.valuation ?? '—'), '0-100，越高越便宜')}
 </div>
 <div class="panel"><h4>📈 股债利差走势</h4>${imgTag('output/guzhaixicha.svg', '股债利差走势')}</div>
 ${panel('📋 股债利差解读（detailed_output.pe_bond_spread）', preBlock(D.pe_bond_spread))}
@@ -444,7 +444,7 @@ ${pageMeta('output/市场分析结果.json')}
   ${statCard('流动性状态', `${liqStateEmoji} ${liqState}`, '来自 insights')}
   ${statCard('融资余额', liqFin, '杠杆资金')}
   ${statCard('Shibor 1M', liqShibor, '银行间利率')}
-  ${statCard('AI 流动性评分', String(scores.liquidity ?? '—'), '0-100')}
+  ${statCard('AI 流动性评分', String(scores.liquidity ?? '—'), '0-100，越高越宽松')}
 </div>
 <div class="panel"><h4>📈 流动性走势</h4>${imgTag('output/liudongxing.svg', '流动性走势')}</div>
 ${panel('📋 流动性指标明细（detailed_output.liquidity_conditions）', preBlock(D.liquidity_conditions))}
@@ -475,7 +475,7 @@ ${pageMeta('output/市场分析结果.json')}
 <div class="cards-grid">
   ${statCard('VIX 波动率', vixVal, vixPct ? `${vixPct}分位` : '')}
   ${statCard('美国10Y国债', bondVal !== '—' ? `${bondVal}%` : '—', bondPct ? `${bondPct}分位` : '')}
-  ${statCard('AI 风险评分', String(scores.risk ?? '—'), '0-100')}
+  ${statCard('AI 风险环境评分', String(scores.risk ?? '—'), '0-100，越高越安全')}
   ${statCard('风险等级', riskLevel, riskScoreRaw ? `综合风险评分：${riskScoreRaw}` : '')}
 </div>
 <div class="grid-2">
@@ -524,13 +524,14 @@ ${pageMeta('output/市场分析结果.json')}
   <h4>🤖 AI 综合评分（ai_insights.comprehensive_score，时间戳 ${esc(ai.timestamp || '—')}）</h4>
   <div class="cards-grid" style="margin-bottom:0">
     ${statCard('综合评分', String(compScore), `市场状态：${marketState}`)}
-    ${statCard('风险评分', String(scores.risk ?? '—'), '')}
-    ${statCard('流动性评分', String(scores.liquidity ?? '—'), '')}
-    ${statCard('估值水平', String(scores.valuation ?? '—'), '')}
-    ${statCard('趋势强度', String(scores.trend ?? '—'), '')}
-    ${statCard('资产配置建议', allocText(), '')}
+    ${statCard('风险环境分', String(scores.risk ?? '—'), '越高越安全')}
+    ${statCard('流动性分', String(scores.liquidity ?? '—'), '越高越宽松')}
+    ${statCard('估值分', String(scores.valuation ?? '—'), '越高越便宜')}
+    ${statCard('趋势分', String(scores.trend ?? '—'), '越高越强')}
+    ${statCard('资产配置建议', allocText(), comp.confidence ? `置信度：${comp.confidence}` : '')}
   </div>
   <p style="margin-top:14px">${esc(comp.summary || '')}</p>
+  ${comp.score_semantics ? `<p class="page-meta">口径：${esc(comp.score_semantics)}${comp.data_coverage != null ? ` · 子指标覆盖率 ${Math.round(Number(comp.data_coverage) * 100)}%` : ''}${comp.confidence ? ` · 置信度 ${esc(String(comp.confidence))}` : ''}</p>` : ''}
 </section>
 
 <section class="panel">
@@ -774,12 +775,12 @@ const manifest = {
     'output/市场分析结果.json': {
       insights: '数组，元素为 [分类, 文本]；分类含 行业轮动/指数差异/风险环境/中美联动/流动性/股债利差/油金比 及偏离预警条目。',
       detailed_output: '对象，键为 sector_rotation / index_divergence / risk_regime / china_us_linkage / liquidity_conditions / pe_bond_spread / oil_gold_ratio，值为该指标的文字解读。',
-      ai_insights: '含 timestamp、cross_indicator_analysis、historical_patterns 与 comprehensive_score（scores: {risk, liquidity, valuation, trend}、comprehensive_score、market_state、recommended_allocation、summary）。',
+      ai_insights: '含 timestamp、cross_indicator_analysis、historical_patterns 与 comprehensive_score（scores: {risk, liquidity, valuation, trend}、comprehensive_score、market_state、recommended_allocation、summary，以及 score_semantics/effective_weights/data_coverage/confidence/dimension_details/methodology）。评分口径：四个维度均为 0-100 且越高越利好风险资产（risk 为风险环境可控度，越高越安全）；缺失指标时权重按可用维度重新归一化。',
       divergence_analysis: '含 total_signals、high_severity、medium_severity、low_severity、by_group、top_divergences、signals（元素字段：indicator、benchmark、method、severity、direction、description、group、current_value、expected_value、detail）。',
     },
     'output/执行报告.json': '管线执行日志：start_time、end_time、tasks[]、errors、warnings、charts、market_signals（洞察字段与 市场分析结果.json 部分重复）。',
   },
-  chart_readability_note: 'output/*.svg 为 matplotlib 渲染图，标签被转成 <path> 轮廓（无 <text>/<title>/<desc>），数值不可从 SVG 机读；PNG 同样不可机读。请读取 JSON/Markdown 报告中的数值。',
+  chart_readability_note: 'output/*.svg 为 matplotlib 渲染图：新版图表已注入 <title>/<desc>（图名与说明），但坐标轴标签仍被转成 <path>，数值系列不可从 SVG 机读；旧图可能无 <title>/<desc>。数值请以 JSON/Markdown 报告为准。',
   datasets,
   pages,
 };
