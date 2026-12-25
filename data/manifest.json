@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-24T15:34:17.000Z",
+  "generated_at": "2026-12-25T01:48:39.000Z",
   "site": {
     "name": "风向日报",
     "url": "https://uu5zn.github.io/",
@@ -11,7 +11,7 @@
     "manifest": "https://uu5zn.github.io/data/manifest.json",
     "sitemap": "https://uu5zn.github.io/sitemap.xml"
   },
-  "latest_data_date": "2026-12-24",
+  "latest_data_date": "2026-12-25",
   "stale_policy": "数据集自身日期（data_date）早于 latest_data_date 时 is_stale=true；age_days 为落后天数。深度报告与部分图表目前由独立流程生成，可能落后于日报。",
   "usage": {
     "no_js_required": "所有 URL 均为静态文件，直接 HTTP GET 即可；中文路径需按 URL 百分号编码（本清单中的 URL 已编码）。",
@@ -49,8 +49,8 @@
       "generated_at": "2026-12-24 10:44:05",
       "page_url": "https://uu5zn.github.io/",
       "route": "/",
-      "age_days": 0,
-      "is_stale": false
+      "age_days": 1,
+      "is_stale": true
     },
     {
       "id": "5day-report",
@@ -67,8 +67,8 @@
       "generated_at": null,
       "page_url": "https://uu5zn.github.io/",
       "route": "/",
-      "age_days": 0,
-      "is_stale": false
+      "age_days": 1,
+      "is_stale": true
     },
     {
       "id": "depth-zf",
@@ -85,7 +85,7 @@
       "generated_at": null,
       "page_url": "https://uu5zn.github.io/depth-zf/",
       "route": "/depth-zf/",
-      "age_days": 17,
+      "age_days": 18,
       "is_stale": true
     },
     {
@@ -103,7 +103,7 @@
       "generated_at": null,
       "page_url": "https://uu5zn.github.io/depth-zs/",
       "route": "/depth-zs/",
-      "age_days": 17,
+      "age_days": 18,
       "is_stale": true
     },
     {
@@ -121,7 +121,7 @@
       "generated_at": null,
       "page_url": "https://uu5zn.github.io/depth-tdx/",
       "route": "/depth-tdx/",
-      "age_days": 17,
+      "age_days": 18,
       "is_stale": true
     },
     {
@@ -139,7 +139,7 @@
       "generated_at": null,
       "page_url": "https://uu5zn.github.io/depth-ai/",
       "route": "/depth-ai/",
-      "age_days": 17,
+      "age_days": 18,
       "is_stale": true
     },
     {
@@ -157,7 +157,7 @@
       "generated_at": null,
       "page_url": "https://uu5zn.github.io/depth-zsai/",
       "route": "/depth-zsai/",
-      "age_days": 17,
+      "age_days": 18,
       "is_stale": true
     },
     {
@@ -175,7 +175,7 @@
       "generated_at": null,
       "page_url": "https://uu5zn.github.io/depth-hb/",
       "route": "/depth-hb/",
-      "age_days": 17,
+      "age_days": 18,
       "is_stale": true
     },
     {
@@ -193,7 +193,7 @@
       "generated_at": null,
       "page_url": "https://uu5zn.github.io/depth-etf/",
       "route": "/depth-etf/",
-      "age_days": 21,
+      "age_days": 22,
       "is_stale": true
     },
     {
@@ -205,9 +205,9 @@
       "url": "https://uu5zn.github.io/output/%E5%B8%82%E5%9C%BA%E5%88%86%E6%9E%90%E6%8A%A5%E5%91%8A.md",
       "path": "/output/市场分析报告.md",
       "format": "text/markdown; charset=utf-8",
-      "bytes": 6891,
-      "sha256": "c896b1bcaa091d358aa276fe756ca4d6b570de0a5ba6c012c41f98e4e5403d99",
-      "data_date": "2026-12-24",
+      "bytes": 6255,
+      "sha256": "28943ec3be9978eb4ffb97c8569f630fb3b492648ad3e5844330a9201c92d38d",
+      "data_date": "2026-12-25",
       "generated_at": null,
       "page_url": "https://uu5zn.github.io/market-analysis/",
       "route": "/market-analysis/",
@@ -259,16 +259,16 @@
       "url": "https://uu5zn.github.io/output/%E5%B8%82%E5%9C%BA%E5%88%86%E6%9E%90%E7%BB%93%E6%9E%9C.json",
       "path": "/output/市场分析结果.json",
       "format": "application/json; charset=utf-8",
-      "bytes": 26708,
-      "sha256": "7e12a8894bb7b45fdaa682435a7ea08a571b75553796613ef8c4a52df681bee7",
-      "data_date": "2026-12-24",
-      "generated_at": "2026-12-24T15:34:17.280548",
+      "bytes": 24631,
+      "sha256": "3ede10a9dd51082e220c184c2ef0b47ea8c349d35cd0d29fc5c3fea099f01ea9",
+      "data_date": "2026-12-25",
+      "generated_at": "2026-12-25T01:48:39.211981",
       "page_url": "https://uu5zn.github.io/market-analysis/",
       "route": "/market-analysis/",
       "json_outline": {
         "insights": {
           "type": "array",
-          "length": 10,
+          "length": 9,
           "item": "tuple(2)"
         },
         "detailed_output": {
@@ -317,10 +317,10 @@
       "url": "https://uu5zn.github.io/output/%E6%89%A7%E8%A1%8C%E6%8A%A5%E5%91%8A.json",
       "path": "/output/执行报告.json",
       "format": "application/json; charset=utf-8",
-      "bytes": 34808,
-      "sha256": "a16f98b29ef922d77a0437f66372851713480747dfa23c8f7f54e783f130056b",
-      "data_date": "2026-12-24",
-      "generated_at": "2026-12-24T15:33:51.163263",
+      "bytes": 32965,
+      "sha256": "454fdcbc90cc7edf9acc7c2f8b90f5d428a37d37cdd7e629807463f3cf205012",
+      "data_date": "2026-12-25",
+      "generated_at": "2026-12-25T01:48:15.421557",
       "page_url": "https://uu5zn.github.io/",
       "route": "/",
       "json_outline": {
@@ -332,7 +332,7 @@
         },
         "tasks": {
           "type": "array",
-          "length": 42,
+          "length": 43,
           "item": [
             "timestamp",
             "category",
@@ -347,7 +347,7 @@
         },
         "warnings": {
           "type": "array",
-          "length": 2,
+          "length": 5,
           "item": "string"
         },
         "charts": {
@@ -357,7 +357,7 @@
         },
         "insights": {
           "type": "array",
-          "length": 10,
+          "length": 9,
           "item": "tuple(2)"
         },
         "market_signals": {
@@ -419,7 +419,7 @@
       "generated_at": "2026-12-07",
       "page_url": "https://uu5zn.github.io/",
       "route": "/",
-      "age_days": 17,
+      "age_days": 18,
       "is_stale": true
     },
     {
@@ -437,7 +437,7 @@
       "generated_at": "2026-12-08",
       "page_url": "https://uu5zn.github.io/",
       "route": "/",
-      "age_days": 16,
+      "age_days": 17,
       "is_stale": true
     },
     {
@@ -455,7 +455,7 @@
       "generated_at": "2026-12-08",
       "page_url": "https://uu5zn.github.io/",
       "route": "/",
-      "age_days": 16,
+      "age_days": 17,
       "is_stale": true
     },
     {
@@ -473,7 +473,7 @@
       "generated_at": "2026-12-08",
       "page_url": "https://uu5zn.github.io/",
       "route": "/",
-      "age_days": 16,
+      "age_days": 17,
       "is_stale": true
     },
     {
@@ -491,7 +491,7 @@
       "generated_at": "2026-12-08",
       "page_url": "https://uu5zn.github.io/",
       "route": "/",
-      "age_days": 16,
+      "age_days": 17,
       "is_stale": true
     },
     {
@@ -509,7 +509,7 @@
       "generated_at": "2026-12-07",
       "page_url": "https://uu5zn.github.io/",
       "route": "/",
-      "age_days": 17,
+      "age_days": 18,
       "is_stale": true
     },
     {
@@ -539,10 +539,10 @@
       "url": "https://uu5zn.github.io/output/global_sectors.svg",
       "path": "/output/global_sectors.svg",
       "format": "image/svg+xml",
-      "bytes": 82034,
-      "sha256": "180fffd837d673e2f433ceb2134bddb3eeb61ede50bbbc5568ca940ee70a5bf6",
-      "data_date": "2026-12-24",
-      "generated_at": "2026-12-24",
+      "bytes": 70821,
+      "sha256": "402baa2dfa82733837979ac1be7f0d2a27bc3252a43bb4e680a8d2135b745440",
+      "data_date": "2026-12-25",
+      "generated_at": "2026-12-25",
       "page_url": "https://uu5zn.github.io/",
       "route": "/",
       "age_days": 0,
@@ -563,7 +563,7 @@
       "generated_at": "2026-08-27",
       "page_url": "https://uu5zn.github.io/",
       "route": "/",
-      "age_days": 119,
+      "age_days": 120,
       "is_stale": true
     },
     {
@@ -581,7 +581,7 @@
       "generated_at": "2026-12-07",
       "page_url": "https://uu5zn.github.io/",
       "route": "/",
-      "age_days": 17,
+      "age_days": 18,
       "is_stale": true
     },
     {
@@ -599,7 +599,7 @@
       "generated_at": "2026-12-07",
       "page_url": "https://uu5zn.github.io/",
       "route": "/",
-      "age_days": 17,
+      "age_days": 18,
       "is_stale": true
     },
     {
@@ -611,10 +611,10 @@
       "url": "https://uu5zn.github.io/output/hsi.svg",
       "path": "/output/hsi.svg",
       "format": "image/svg+xml",
-      "bytes": 37299,
-      "sha256": "172732885c0375b42132206c1bcc24358df5756151fc521c9b2e8bba81e49cb0",
-      "data_date": "2026-12-24",
-      "generated_at": "2026-12-24",
+      "bytes": 36139,
+      "sha256": "e2f425189fc31ae5c7c48afa1e11c75bda2e8d8171e4302562d41266e36fa7b1",
+      "data_date": "2026-12-25",
+      "generated_at": "2026-12-25",
       "page_url": "https://uu5zn.github.io/",
       "route": "/",
       "age_days": 0,
@@ -629,10 +629,10 @@
       "url": "https://uu5zn.github.io/output/hsi_rut_comparison.svg",
       "path": "/output/hsi_rut_comparison.svg",
       "format": "image/svg+xml",
-      "bytes": 360419,
-      "sha256": "9d51cf0dac1d1bc9b41351009e34df8c0bad0f3afba1160b8a3bbbb444a209be",
-      "data_date": "2026-12-24",
-      "generated_at": "2026-12-24",
+      "bytes": 360241,
+      "sha256": "12801ed5a7e2dd2533fc4bbd33c22484bd16a5f08a6738bfc8fc99b07fe65123",
+      "data_date": "2026-12-25",
+      "generated_at": "2026-12-25",
       "page_url": "https://uu5zn.github.io/",
       "route": "/",
       "age_days": 0,
@@ -647,10 +647,10 @@
       "url": "https://uu5zn.github.io/output/jyb_gz.svg",
       "path": "/output/jyb_gz.svg",
       "format": "image/svg+xml",
-      "bytes": 62036,
-      "sha256": "4033351966b75cb034a328c4ea579cf93316ffa0a76d67c974884518a299d3b3",
-      "data_date": "2026-12-24",
-      "generated_at": "2026-12-24",
+      "bytes": 62146,
+      "sha256": "b4e91a8cf83b897487602ce228f55c07b0168816425c5cedff44d529879f91b2",
+      "data_date": "2026-12-25",
+      "generated_at": "2026-12-25",
       "page_url": "https://uu5zn.github.io/",
       "route": "/",
       "age_days": 0,
@@ -665,10 +665,10 @@
       "url": "https://uu5zn.github.io/output/liudongxing.svg",
       "path": "/output/liudongxing.svg",
       "format": "image/svg+xml",
-      "bytes": 54579,
-      "sha256": "47ee4e257e6f9a129115f16f3810f379eed1ea4aa56e8580b1f461edd8a33ef7",
-      "data_date": "2026-12-24",
-      "generated_at": "2026-12-24",
+      "bytes": 54727,
+      "sha256": "3bc5f454717940592fc8fd2ee7d2b589408be00c09209754e232364630887608",
+      "data_date": "2026-12-25",
+      "generated_at": "2026-12-25",
       "page_url": "https://uu5zn.github.io/",
       "route": "/",
       "age_days": 0,
@@ -689,7 +689,7 @@
       "generated_at": "2026-12-07",
       "page_url": "https://uu5zn.github.io/",
       "route": "/",
-      "age_days": 17,
+      "age_days": 18,
       "is_stale": true
     },
     {
@@ -701,10 +701,10 @@
       "url": "https://uu5zn.github.io/output/nasdaq.svg",
       "path": "/output/nasdaq.svg",
       "format": "image/svg+xml",
-      "bytes": 39396,
-      "sha256": "5c1e280b7869b423307468b53bd4a33d6caca13541a7bc307aec8190cd440aba",
-      "data_date": "2026-12-24",
-      "generated_at": "2026-12-24",
+      "bytes": 34909,
+      "sha256": "3b8dc11c7ca5ddf563dabac8a94e772241358e643d8c2c55437c2a2c1072fe6e",
+      "data_date": "2026-12-25",
+      "generated_at": "2026-12-25",
       "page_url": "https://uu5zn.github.io/",
       "route": "/",
       "age_days": 0,
@@ -719,10 +719,10 @@
       "url": "https://uu5zn.github.io/output/nikkei225.svg",
       "path": "/output/nikkei225.svg",
       "format": "image/svg+xml",
-      "bytes": 36353,
-      "sha256": "8e5a9b8929d2f4a0ba9f06c62ccac81e51acb7de2d588d135ecf811d9be21965",
-      "data_date": "2026-12-24",
-      "generated_at": "2026-12-24",
+      "bytes": 36460,
+      "sha256": "00ccd9416898e0e2964e5f2ad4588b94c8fb9b466ed4480a7dd7ccb3c93b09a8",
+      "data_date": "2026-12-25",
+      "generated_at": "2026-12-25",
       "page_url": "https://uu5zn.github.io/",
       "route": "/",
       "age_days": 0,
@@ -737,10 +737,10 @@
       "url": "https://uu5zn.github.io/output/rmb.svg",
       "path": "/output/rmb.svg",
       "format": "image/svg+xml",
-      "bytes": 36950,
-      "sha256": "a7aedb2881acce9d990859131209d7607032554e9eb4392b790e4e695f7b9a22",
-      "data_date": "2026-12-24",
-      "generated_at": "2026-12-24",
+      "bytes": 36474,
+      "sha256": "970771cfb32a5f9e5b48edb420a935f86d03d1c15650af26569daf6ff7c5c8b0",
+      "data_date": "2026-12-25",
+      "generated_at": "2026-12-25",
       "page_url": "https://uu5zn.github.io/",
       "route": "/",
       "age_days": 0,
@@ -755,10 +755,10 @@
       "url": "https://uu5zn.github.io/output/rongziyue_1.svg",
       "path": "/output/rongziyue_1.svg",
       "format": "image/svg+xml",
-      "bytes": 68132,
-      "sha256": "b7f4bbbe5a9c3f03b3cb9cdfdb7c974a9f19509afaf7d156d8e5b20936b5f3f0",
-      "data_date": "2026-12-24",
-      "generated_at": "2026-12-24",
+      "bytes": 68286,
+      "sha256": "2d9e3b3599811a5859860ac8f8679b3d4f2e5ec78a13f16107a4d908123f97e2",
+      "data_date": "2026-12-25",
+      "generated_at": "2026-12-25",
       "page_url": "https://uu5zn.github.io/",
       "route": "/",
       "age_days": 0,
@@ -773,10 +773,10 @@
       "url": "https://uu5zn.github.io/output/rongziyue_2.svg",
       "path": "/output/rongziyue_2.svg",
       "format": "image/svg+xml",
-      "bytes": 54567,
-      "sha256": "79eeb610082e1a77616913da6e178c4d09c74da397acea485f429cb09c8e118e",
-      "data_date": "2026-12-24",
-      "generated_at": "2026-12-24",
+      "bytes": 54724,
+      "sha256": "7f746ed5fab7dd818ed7eabb003e0ac3831448f7b92bddf3f5fa3c1356dfbc3c",
+      "data_date": "2026-12-25",
+      "generated_at": "2026-12-25",
       "page_url": "https://uu5zn.github.io/",
       "route": "/",
       "age_days": 0,
@@ -791,10 +791,10 @@
       "url": "https://uu5zn.github.io/output/rongziyue_ma.svg",
       "path": "/output/rongziyue_ma.svg",
       "format": "image/svg+xml",
-      "bytes": 35917,
-      "sha256": "4d40462674970f4cec7eb8f578823af0697dd682d5e46c36fde93725ad7b5f44",
-      "data_date": "2026-12-24",
-      "generated_at": "2026-12-24",
+      "bytes": 34156,
+      "sha256": "1d41243e2a968af6d06500e2092f78960bae2bd78684a7ec2ec7061dd77b7571",
+      "data_date": "2026-12-25",
+      "generated_at": "2026-12-25",
       "page_url": "https://uu5zn.github.io/",
       "route": "/",
       "age_days": 0,
@@ -809,10 +809,10 @@
       "url": "https://uu5zn.github.io/output/rs2000.svg",
       "path": "/output/rs2000.svg",
       "format": "image/svg+xml",
-      "bytes": 39272,
-      "sha256": "395b2e6d92233a332655a507ce76ebc60f866ae03f7f4bcf0e9995ba9940c0c0",
-      "data_date": "2026-12-24",
-      "generated_at": "2026-12-24",
+      "bytes": 39404,
+      "sha256": "c086a564318eb10d2e57b226e5c90d9302bb3e0d8461e599052e9f248f20e13f",
+      "data_date": "2026-12-25",
+      "generated_at": "2026-12-25",
       "page_url": "https://uu5zn.github.io/",
       "route": "/",
       "age_days": 0,
@@ -833,8 +833,8 @@
       "generated_at": "2026-12-24",
       "page_url": "https://uu5zn.github.io/",
       "route": "/",
-      "age_days": 0,
-      "is_stale": false
+      "age_days": 1,
+      "is_stale": true
     },
     {
       "id": "chart-sp500",
@@ -845,10 +845,10 @@
       "url": "https://uu5zn.github.io/output/sp500.svg",
       "path": "/output/sp500.svg",
       "format": "image/svg+xml",
-      "bytes": 37943,
-      "sha256": "f9e2603f124f09ab29f1f3233d8faa30cbb5e60fe53382d777ca4987e3c5b8a4",
-      "data_date": "2026-12-24",
-      "generated_at": "2026-12-24",
+      "bytes": 38094,
+      "sha256": "abcccf87c0c1d659dd57efa6c15bb6a2271d778e57fb21184b8d704350e24d3d",
+      "data_date": "2026-12-25",
+      "generated_at": "2026-12-25",
       "page_url": "https://uu5zn.github.io/",
       "route": "/",
       "age_days": 0,
@@ -869,7 +869,7 @@
       "generated_at": "2026-12-07",
       "page_url": "https://uu5zn.github.io/",
       "route": "/",
-      "age_days": 17,
+      "age_days": 18,
       "is_stale": true
     },
     {
@@ -881,10 +881,10 @@
       "url": "https://uu5zn.github.io/output/tenbond.svg",
       "path": "/output/tenbond.svg",
       "format": "image/svg+xml",
-      "bytes": 35861,
-      "sha256": "66f0d05daa11f6f010a7ad275ac46dc771c54995ad5a175dd41e3a4cfb9850b0",
-      "data_date": "2026-12-24",
-      "generated_at": "2026-12-24",
+      "bytes": 35130,
+      "sha256": "dae5b2a811fae2412b1c42b74610ea8a87ca4aaaad01b10d874864c12e2a2466",
+      "data_date": "2026-12-25",
+      "generated_at": "2026-12-25",
       "page_url": "https://uu5zn.github.io/",
       "route": "/",
       "age_days": 0,
@@ -899,10 +899,10 @@
       "url": "https://uu5zn.github.io/output/vix.svg",
       "path": "/output/vix.svg",
       "format": "image/svg+xml",
-      "bytes": 36431,
-      "sha256": "bf99ddcba5713e2721a5e3343d51cb1b87daf0d96bf2b9e88157740f7beb0001",
-      "data_date": "2026-12-24",
-      "generated_at": "2026-12-24",
+      "bytes": 36562,
+      "sha256": "1564ed94178316cd8da8eef852be8fd1d12cab923c9de598d962e7acb8d6aaf0",
+      "data_date": "2026-12-25",
+      "generated_at": "2026-12-25",
       "page_url": "https://uu5zn.github.io/",
       "route": "/",
       "age_days": 0,
@@ -917,10 +917,10 @@
       "url": "https://uu5zn.github.io/output/vnq.svg",
       "path": "/output/vnq.svg",
       "format": "image/svg+xml",
-      "bytes": 34944,
-      "sha256": "386c52dfa8724e96b84394383ffe06bbd1c880c426a2c7d8161fbf831a841060",
-      "data_date": "2026-12-24",
-      "generated_at": "2026-12-24",
+      "bytes": 39098,
+      "sha256": "91053996e93d1c729750dcbc20cbdee181f8a8abf1fde72d4eacb8338f69eef7",
+      "data_date": "2026-12-25",
+      "generated_at": "2026-12-25",
       "page_url": "https://uu5zn.github.io/",
       "route": "/",
       "age_days": 0,
@@ -941,7 +941,7 @@
       "generated_at": "2026-12-07",
       "page_url": "https://uu5zn.github.io/",
       "route": "/",
-      "age_days": 17,
+      "age_days": 18,
       "is_stale": true
     },
     {
@@ -959,7 +959,7 @@
       "generated_at": "2026-12-07",
       "page_url": "https://uu5zn.github.io/",
       "route": "/",
-      "age_days": 17,
+      "age_days": 18,
       "is_stale": true
     },
     {
@@ -977,7 +977,7 @@
       "generated_at": "2026-12-07",
       "page_url": "https://uu5zn.github.io/",
       "route": "/",
-      "age_days": 17,
+      "age_days": 18,
       "is_stale": true
     },
     {
@@ -995,7 +995,7 @@
       "generated_at": "2026-12-08",
       "page_url": "https://uu5zn.github.io/",
       "route": "/",
-      "age_days": 16,
+      "age_days": 17,
       "is_stale": true
     },
     {
@@ -1013,7 +1013,7 @@
       "generated_at": "2026-12-07",
       "page_url": "https://uu5zn.github.io/",
       "route": "/",
-      "age_days": 17,
+      "age_days": 18,
       "is_stale": true
     }
   ],
@@ -1024,7 +1024,7 @@
       "source_file": "index.html",
       "title": "风向日报 - A股市场情绪分析 | 融资余额、两融轮动与宏观风向标",
       "description": "风向日报为国内A股投资者提供每日动态市场分析。聚合融资余额走势、两融轮动、中美市场联动、股债利差及风险环境解读，助您精准捕捉A股行业轮动与宏观趋势。",
-      "data_date": "2026-12-24",
+      "data_date": "2026-12-25",
       "is_stale": false,
       "source_datasets": [
         "https://uu5zn.github.io/output/%E5%B8%82%E5%9C%BA%E5%88%86%E6%9E%90%E7%BB%93%E6%9E%9C.json"
@@ -1036,7 +1036,7 @@
       "source_file": "financing-balance/index.html",
       "title": "融资余额 | 风向日报",
       "description": "A股融资余额走势分析：融资余额变化与股汇变化、大盘/小盘指数同步趋势，两融杠杆资金与流动性状态。",
-      "data_date": "2026-12-24",
+      "data_date": "2026-12-25",
       "is_stale": false,
       "source_datasets": [
         "https://uu5zn.github.io/output/%E5%B8%82%E5%9C%BA%E5%88%86%E6%9E%90%E7%BB%93%E6%9E%9C.json"
@@ -1048,7 +1048,7 @@
       "source_file": "china-us-linkage/index.html",
       "title": "中美联动 | 风向日报",
       "description": "中美股市联动分析：恒生指数、罗素2000、美元兑人民币汇率、HSI-RS2000 相关性及中美联动状态。",
-      "data_date": "2026-12-24",
+      "data_date": "2026-12-25",
       "is_stale": false,
       "source_datasets": [
         "https://uu5zn.github.io/output/%E5%B8%82%E5%9C%BA%E5%88%86%E6%9E%90%E7%BB%93%E6%9E%9C.json"
@@ -1060,7 +1060,7 @@
       "source_file": "stock-bond-spread/index.html",
       "title": "股债利差 | 风向日报",
       "description": "股债利差与估值分位分析：股债利差走势、历史分位与股票性价比。",
-      "data_date": "2026-12-24",
+      "data_date": "2026-12-25",
       "is_stale": false,
       "source_datasets": [
         "https://uu5zn.github.io/output/%E5%B8%82%E5%9C%BA%E5%88%86%E6%9E%90%E7%BB%93%E6%9E%9C.json"
@@ -1072,7 +1072,7 @@
       "source_file": "liquidity/index.html",
       "title": "流动性 | 风向日报",
       "description": "市场流动性分析：融资余额、Shibor 1M 利率、流动性状态与 AI 流动性评分。",
-      "data_date": "2026-12-24",
+      "data_date": "2026-12-25",
       "is_stale": false,
       "source_datasets": [
         "https://uu5zn.github.io/output/%E5%B8%82%E5%9C%BA%E5%88%86%E6%9E%90%E7%BB%93%E6%9E%9C.json"
@@ -1084,7 +1084,7 @@
       "source_file": "oil-gold-ratio/index.html",
       "title": "油金比与国债 | 风向日报",
       "description": "油金比（原油/黄金）历史分位与偏离度，以及美国10年期国债收益率走势。",
-      "data_date": "2026-12-24",
+      "data_date": "2026-12-25",
       "is_stale": false,
       "source_datasets": [
         "https://uu5zn.github.io/output/%E5%B8%82%E5%9C%BA%E5%88%86%E6%9E%90%E7%BB%93%E6%9E%9C.json"
@@ -1096,7 +1096,7 @@
       "source_file": "market-analysis/index.html",
       "title": "市场分析 | 风向日报",
       "description": "每日市场分析：行业轮动、指数差异、风险环境、中美联动、流动性、股债利差、油金比、偏离信号与 AI 综合评分。",
-      "data_date": "2026-12-24",
+      "data_date": "2026-12-25",
       "is_stale": false,
       "source_datasets": [
         "https://uu5zn.github.io/output/%E5%B8%82%E5%9C%BA%E5%88%86%E6%9E%90%E7%BB%93%E6%9E%9C.json"
@@ -1192,7 +1192,7 @@
       "source_file": "risk-environment/index.html",
       "title": "风险环境 | 风向日报",
       "description": "市场风险环境分析：VIX 波动率、美国10年期国债收益率、风险评分与风险等级。",
-      "data_date": "2026-12-24",
+      "data_date": "2026-12-25",
       "is_stale": false,
       "source_datasets": [
         "https://uu5zn.github.io/output/%E5%B8%82%E5%9C%BA%E5%88%86%E6%9E%90%E7%BB%93%E6%9E%9C.json"
