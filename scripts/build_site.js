@@ -17,9 +17,9 @@ const marked = markedPkg.marked || markedPkg;
 
 const ROOT = path.join(__dirname, '..');
 const SITE = 'https://uu5zn.github.io';
-const BUILD_TIME = new Date();
-const BUILD_ISO = BUILD_TIME.toISOString();
-const BUILD_DATE = BUILD_ISO.slice(0, 10);
+// 不可在生成物里写入墙钟时间：否则每次定时构建都会产生 diff，触发无意义的提交与 Pages 部署。
+// 所有“生成时间”均从数据集的 generated_at 推导（数据不变 → 输出逐字节不变 → 工作流跳过提交）。
+const BUILD_DATE = '1970-01-01';
 const LATEST_ROUTE = '/market-analysis/';
 
 const abs = (p) => path.join(ROOT, p);
@@ -233,6 +233,18 @@ for (const d of datasets) {
 }
 const datasetByFile = Object.fromEntries(datasets.map((d) => [d.path.replace(/^\//, ''), d]));
 
+// 数据驱动的生成时间（取所有数据集 generated_at 的最大值，统一为 UTC ISO），保证构建可复现。
+const DATA_ISO = (() => {
+  let best = '';
+  for (const d of datasets) {
+    const m = /^(\d{4})-(\d{2})-(\d{2})(?:[T ](\d{2}):(\d{2})(?::(\d{2}))?)?/.exec(String(d.generated_at || ''));
+    if (!m) continue;
+    const iso = `${m[1]}-${m[2]}-${m[3]}T${m[4] || '00'}:${m[5] || '00'}:${m[6] || '00'}.000Z`;
+    if (iso > best) best = iso;
+  }
+  return best || `${latestDataDate || BUILD_DATE}T00:00:00.000Z`;
+})();
+
 /* ---------------- 从 insights 解析页面用的动态数值 ---------------- */
 const stripLeading = (s, label) => String(s || '').replace(new RegExp('^' + label), '').trim();
 const rot = insightMap['行业轮动'] || '';
@@ -345,7 +357,7 @@ function homeContent() {
   const todayMd = read('today_report.md') || '';
   const fiveMd = read('5day_report.md') || '';
   return `
-<p class="page-meta">最新数据日期：${esc(latestDataDate)} · 页面构建时间：${esc(BUILD_ISO)} · <a href="/llms.txt">llms.txt</a> · <a href="/llms-full.txt">llms-full.txt</a> · <a href="/data/manifest.json">data/manifest.json</a></p>
+<p class="page-meta">最新数据日期：${esc(latestDataDate)} · 数据生成时间：${esc(DATA_ISO)} · <a href="/llms.txt">llms.txt</a> · <a href="/llms-full.txt">llms-full.txt</a> · <a href="/data/manifest.json">data/manifest.json</a></p>
 <div class="report-section">
   <h2 class="section-title">📅 今日报告</h2>
   <div class="markdown-content">${renderMarkdown(todayMd)}</div>
@@ -735,7 +747,7 @@ const pages = ROUTES.map((r) => {
 /* ---------------- data/manifest.json ---------------- */
 const manifest = {
   schema_version: '1.0',
-  generated_at: BUILD_ISO,
+  generated_at: DATA_ISO,
   site: {
     name: '风向日报',
     url: SITE + '/',
@@ -786,7 +798,7 @@ function buildLlmsTxt() {
   lines.push(`- 最新数据日期: ${latestDataDate}`);
   lines.push(`- 数据清单（JSON）: ${SITE}/data/manifest.json`);
   lines.push(`- 全文合并（所有文本报告 + JSON）: ${SITE}/llms-full.txt`);
-  lines.push(`- 构建时间: ${BUILD_ISO}`);
+  lines.push(`- 数据生成时间: ${DATA_ISO}`);
   lines.push('');
   lines.push('## 结构化数据（优先读取）');
   lines.push('');
@@ -829,7 +841,7 @@ function buildLlmsFullTxt() {
   const out = [];
   out.push('# 风向日报 - 全量文本数据');
   out.push('');
-  out.push(`> 生成时间: ${BUILD_ISO}；最新数据日期: ${latestDataDate}；索引: ${SITE}/llms.txt；清单: ${SITE}/data/manifest.json`);
+  out.push(`> 数据生成时间: ${DATA_ISO}；最新数据日期: ${latestDataDate}；索引: ${SITE}/llms.txt；清单: ${SITE}/data/manifest.json`);
   out.push('> 本文件合并了站点全部可机读的 Markdown / JSON 文本。图表 SVG/PNG 未包含（数值不可机读）。');
   out.push('');
   const textFiles = [
@@ -918,3 +930,7 @@ write('404.html', build404());
 console.log(`[build] latest_data_date=${latestDataDate} datasets=${datasets.length} pages=${pages.length}`);
 console.log('[build] stale datasets:', datasets.filter((d) => d.is_stale).map((d) => `${d.path}(${d.data_date})`).join(', ') || 'none');
 console.log(`[build] bytes: manifest=${Buffer.byteLength(JSON.stringify(manifest))} llms=${Buffer.byteLength(buildLlmsTxt())} llms-full=${Buffer.byteLength(buildLlmsFullTxt())}`);
+
+// 源数据质量告警：U+FFFD（替换字符）说明上游文本存在编码损坏，需在生成端修复。
+const corrupt = datasets.filter((d) => (d.kind === 'markdown' || d.kind === 'json') && /\uFFFD/.test(read(d.path.replace(/^\//, '')) || ''));
+if (corrupt.length) console.warn('[build] WARN 源数据含 U+FFFD 替换字符（请在上游修复）:', corrupt.map((d) => d.path).join(', '));

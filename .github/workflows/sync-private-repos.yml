@@ -8,9 +8,11 @@ name: 同步数据源并重建静态站点
 # 页面 HTML、manifest、llms.txt、sitemap.xml 只由本工作流里的 npm run build 生成，不允许其他链路直写。
 
 on:
+  # 定时兜底：排在数据生产之后，避免同步到上一轮报告。
+  #   analyse: 21:30 / 08:00 UTC；rss aggregate-json: 22:05 / 10:05 UTC
   schedule:
-    - cron: '0 22 * * 1-5'
-    - cron: '0 9 * * *'
+    - cron: '20 22 * * 1-5'   # 北京时间 06:20（rss 06:05 报告之后）
+    - cron: '30 10 * * *'     # 北京时间 18:30（rss 18:05 报告之后）
   workflow_dispatch:
   repository_dispatch:
     types: [data-updated]
