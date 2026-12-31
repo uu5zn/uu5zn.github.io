@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-30T15:56:10.000Z",
+  "generated_at": "2026-12-31T08:57:04.000Z",
   "site": {
     "name": "风向日报",
     "url": "https://uu5zn.github.io/",
@@ -11,7 +11,7 @@
     "manifest": "https://uu5zn.github.io/data/manifest.json",
     "sitemap": "https://uu5zn.github.io/sitemap.xml"
   },
-  "latest_data_date": "2026-12-30",
+  "latest_data_date": "2026-12-31",
   "stale_policy": "数据集自身日期（data_date）早于 latest_data_date 时 is_stale=true；age_days 为落后天数。深度报告与部分图表目前由独立流程生成，可能落后于日报。",
   "usage": {
     "no_js_required": "所有 URL 均为静态文件，直接 HTTP GET 即可；中文路径需按 URL 百分号编码（本清单中的 URL 已编码）。",
@@ -43,14 +43,14 @@
       "url": "https://uu5zn.github.io/today_report.md",
       "path": "/today_report.md",
       "format": "text/markdown; charset=utf-8",
-      "bytes": 887,
-      "sha256": "6abc8db33c21a9ae2b6d16163ca65a7fe92572767954538dadafd80ac1d2189d",
-      "data_date": "2026-12-24",
-      "generated_at": "2026-12-24 10:44:05",
+      "bytes": 5198,
+      "sha256": "7394c38992f5a0c897a2ab23ec6183c74a175ff6bba75ef2c60fb586e72e15d4",
+      "data_date": "2026-12-31",
+      "generated_at": "2026-12-31 08:57:04",
       "page_url": "https://uu5zn.github.io/",
       "route": "/",
-      "age_days": 6,
-      "is_stale": true
+      "age_days": 0,
+      "is_stale": false
     },
     {
       "id": "5day-report",
@@ -61,14 +61,14 @@
       "url": "https://uu5zn.github.io/5day_report.md",
       "path": "/5day_report.md",
       "format": "text/markdown; charset=utf-8",
-      "bytes": 7587,
-      "sha256": "2f2fbe8b79453ee113b9e0ee32791b5a3a8121267cf63af5ebbaac73dc7953ab",
-      "data_date": "2026-12-24",
+      "bytes": 7951,
+      "sha256": "c964254cd2b4175193ae219cc952316d57d15122370db272ab8e525217b32e6b",
+      "data_date": "2026-12-31",
       "generated_at": null,
       "page_url": "https://uu5zn.github.io/",
       "route": "/",
-      "age_days": 6,
-      "is_stale": true
+      "age_days": 0,
+      "is_stale": false
     },
     {
       "id": "depth-zf",
@@ -85,7 +85,7 @@
       "generated_at": null,
       "page_url": "https://uu5zn.github.io/depth-zf/",
       "route": "/depth-zf/",
-      "age_days": 135,
+      "age_days": 136,
       "is_stale": true
     },
     {
@@ -103,8 +103,8 @@
       "generated_at": null,
       "page_url": "https://uu5zn.github.io/depth-zs/",
       "route": "/depth-zs/",
-      "age_days": 0,
-      "is_stale": false
+      "age_days": 1,
+      "is_stale": true
     },
     {
       "id": "depth-tdx",
@@ -121,7 +121,7 @@
       "generated_at": null,
       "page_url": "https://uu5zn.github.io/depth-tdx/",
       "route": "/depth-tdx/",
-      "age_days": 135,
+      "age_days": 136,
       "is_stale": true
     },
     {
@@ -139,7 +139,7 @@
       "generated_at": null,
       "page_url": "https://uu5zn.github.io/depth-ai/",
       "route": "/depth-ai/",
-      "age_days": 6,
+      "age_days": 7,
       "is_stale": true
     },
     {
@@ -175,7 +175,7 @@
       "generated_at": null,
       "page_url": "https://uu5zn.github.io/depth-hb/",
       "route": "/depth-hb/",
-      "age_days": 1,
+      "age_days": 2,
       "is_stale": true
     },
     {
@@ -193,7 +193,7 @@
       "generated_at": null,
       "page_url": "https://uu5zn.github.io/depth-etf/",
       "route": "/depth-etf/",
-      "age_days": 7,
+      "age_days": 8,
       "is_stale": true
     },
     {
@@ -211,8 +211,8 @@
       "generated_at": null,
       "page_url": "https://uu5zn.github.io/market-analysis/",
       "route": "/market-analysis/",
-      "age_days": 0,
-      "is_stale": false
+      "age_days": 1,
+      "is_stale": true
     },
     {
       "id": "readme",
@@ -308,8 +308,8 @@
           ]
         }
       },
-      "age_days": 0,
-      "is_stale": false
+      "age_days": 1,
+      "is_stale": true
     },
     {
       "id": "execution-report-json",
@@ -407,8 +407,8 @@
           "type": "string"
         }
       },
-      "age_days": 0,
-      "is_stale": false
+      "age_days": 1,
+      "is_stale": true
     },
     {
       "id": "chart-60日涨幅区间分布",
@@ -425,7 +425,7 @@
       "generated_at": "2026-08-17",
       "page_url": "https://uu5zn.github.io/",
       "route": "/",
-      "age_days": 135,
+      "age_days": 136,
       "is_stale": true
     },
     {
@@ -443,7 +443,7 @@
       "generated_at": "2026-12-25",
       "page_url": "https://uu5zn.github.io/",
       "route": "/",
-      "age_days": 5,
+      "age_days": 6,
       "is_stale": true
     },
     {
@@ -461,7 +461,7 @@
       "generated_at": "2026-12-25",
       "page_url": "https://uu5zn.github.io/",
       "route": "/",
-      "age_days": 5,
+      "age_days": 6,
       "is_stale": true
     },
     {
@@ -479,7 +479,7 @@
       "generated_at": "2026-12-25",
       "page_url": "https://uu5zn.github.io/",
       "route": "/",
-      "age_days": 5,
+      "age_days": 6,
       "is_stale": true
     },
     {
@@ -497,7 +497,7 @@
       "generated_at": "2026-12-25",
       "page_url": "https://uu5zn.github.io/",
       "route": "/",
-      "age_days": 5,
+      "age_days": 6,
       "is_stale": true
     },
     {
@@ -515,8 +515,8 @@
       "generated_at": "2026-12-30",
       "page_url": "https://uu5zn.github.io/",
       "route": "/",
-      "age_days": 0,
-      "is_stale": false
+      "age_days": 1,
+      "is_stale": true
     },
     {
       "id": "chart-fig1_shares_vs_index",
@@ -551,8 +551,8 @@
       "generated_at": "2026-12-30",
       "page_url": "https://uu5zn.github.io/",
       "route": "/",
-      "age_days": 0,
-      "is_stale": false
+      "age_days": 1,
+      "is_stale": true
     },
     {
       "id": "chart-guzhaixicha",
@@ -569,7 +569,7 @@
       "generated_at": "2026-08-27",
       "page_url": "https://uu5zn.github.io/",
       "route": "/",
-      "age_days": 125,
+      "age_days": 126,
       "is_stale": true
     },
     {
@@ -587,8 +587,8 @@
       "generated_at": "2026-12-30",
       "page_url": "https://uu5zn.github.io/",
       "route": "/",
-      "age_days": 0,
-      "is_stale": false
+      "age_days": 1,
+      "is_stale": true
     },
     {
       "id": "chart-hot_concepts_wave_distribution",
@@ -605,8 +605,8 @@
       "generated_at": "2026-12-30",
       "page_url": "https://uu5zn.github.io/",
       "route": "/",
-      "age_days": 0,
-      "is_stale": false
+      "age_days": 1,
+      "is_stale": true
     },
     {
       "id": "chart-hsi",
@@ -623,8 +623,8 @@
       "generated_at": "2026-12-30",
       "page_url": "https://uu5zn.github.io/",
       "route": "/",
-      "age_days": 0,
-      "is_stale": false
+      "age_days": 1,
+      "is_stale": true
     },
     {
       "id": "chart-hsi_rut_comparison",
@@ -641,8 +641,8 @@
       "generated_at": "2026-12-30",
       "page_url": "https://uu5zn.github.io/",
       "route": "/",
-      "age_days": 0,
-      "is_stale": false
+      "age_days": 1,
+      "is_stale": true
     },
     {
       "id": "chart-jyb_gz",
@@ -659,8 +659,8 @@
       "generated_at": "2026-12-30",
       "page_url": "https://uu5zn.github.io/",
       "route": "/",
-      "age_days": 0,
-      "is_stale": false
+      "age_days": 1,
+      "is_stale": true
     },
     {
       "id": "chart-liudongxing",
@@ -677,8 +677,8 @@
       "generated_at": "2026-12-30",
       "page_url": "https://uu5zn.github.io/",
       "route": "/",
-      "age_days": 0,
-      "is_stale": false
+      "age_days": 1,
+      "is_stale": true
     },
     {
       "id": "chart-market_sentiment_chart",
@@ -695,8 +695,8 @@
       "generated_at": "2026-12-30",
       "page_url": "https://uu5zn.github.io/",
       "route": "/",
-      "age_days": 0,
-      "is_stale": false
+      "age_days": 1,
+      "is_stale": true
     },
     {
       "id": "chart-nasdaq",
@@ -713,8 +713,8 @@
       "generated_at": "2026-12-30",
       "page_url": "https://uu5zn.github.io/",
       "route": "/",
-      "age_days": 0,
-      "is_stale": false
+      "age_days": 1,
+      "is_stale": true
     },
     {
       "id": "chart-nikkei225",
@@ -731,8 +731,8 @@
       "generated_at": "2026-12-30",
       "page_url": "https://uu5zn.github.io/",
       "route": "/",
-      "age_days": 0,
-      "is_stale": false
+      "age_days": 1,
+      "is_stale": true
     },
     {
       "id": "chart-rmb",
@@ -749,8 +749,8 @@
       "generated_at": "2026-12-30",
       "page_url": "https://uu5zn.github.io/",
       "route": "/",
-      "age_days": 0,
-      "is_stale": false
+      "age_days": 1,
+      "is_stale": true
     },
     {
       "id": "chart-rongziyue_1",
@@ -767,8 +767,8 @@
       "generated_at": "2026-12-30",
       "page_url": "https://uu5zn.github.io/",
       "route": "/",
-      "age_days": 0,
-      "is_stale": false
+      "age_days": 1,
+      "is_stale": true
     },
     {
       "id": "chart-rongziyue_2",
@@ -785,8 +785,8 @@
       "generated_at": "2026-12-30",
       "page_url": "https://uu5zn.github.io/",
       "route": "/",
-      "age_days": 0,
-      "is_stale": false
+      "age_days": 1,
+      "is_stale": true
     },
     {
       "id": "chart-rongziyue_ma",
@@ -803,8 +803,8 @@
       "generated_at": "2026-12-30",
       "page_url": "https://uu5zn.github.io/",
       "route": "/",
-      "age_days": 0,
-      "is_stale": false
+      "age_days": 1,
+      "is_stale": true
     },
     {
       "id": "chart-rs2000",
@@ -821,8 +821,8 @@
       "generated_at": "2026-12-30",
       "page_url": "https://uu5zn.github.io/",
       "route": "/",
-      "age_days": 0,
-      "is_stale": false
+      "age_days": 1,
+      "is_stale": true
     },
     {
       "id": "chart-sector_rotation",
@@ -839,8 +839,8 @@
       "generated_at": "2026-12-30",
       "page_url": "https://uu5zn.github.io/",
       "route": "/",
-      "age_days": 0,
-      "is_stale": false
+      "age_days": 1,
+      "is_stale": true
     },
     {
       "id": "chart-sp500",
@@ -857,8 +857,8 @@
       "generated_at": "2026-12-30",
       "page_url": "https://uu5zn.github.io/",
       "route": "/",
-      "age_days": 0,
-      "is_stale": false
+      "age_days": 1,
+      "is_stale": true
     },
     {
       "id": "chart-tdx_cluster_industry",
@@ -875,7 +875,7 @@
       "generated_at": "2026-08-17",
       "page_url": "https://uu5zn.github.io/",
       "route": "/",
-      "age_days": 135,
+      "age_days": 136,
       "is_stale": true
     },
     {
@@ -893,8 +893,8 @@
       "generated_at": "2026-12-30",
       "page_url": "https://uu5zn.github.io/",
       "route": "/",
-      "age_days": 0,
-      "is_stale": false
+      "age_days": 1,
+      "is_stale": true
     },
     {
       "id": "chart-vix",
@@ -911,8 +911,8 @@
       "generated_at": "2026-12-30",
       "page_url": "https://uu5zn.github.io/",
       "route": "/",
-      "age_days": 0,
-      "is_stale": false
+      "age_days": 1,
+      "is_stale": true
     },
     {
       "id": "chart-vnq",
@@ -929,8 +929,8 @@
       "generated_at": "2026-12-30",
       "page_url": "https://uu5zn.github.io/",
       "route": "/",
-      "age_days": 0,
-      "is_stale": false
+      "age_days": 1,
+      "is_stale": true
     },
     {
       "id": "chart-个股数量分布矩阵",
@@ -947,7 +947,7 @@
       "generated_at": "2026-08-17",
       "page_url": "https://uu5zn.github.io/",
       "route": "/",
-      "age_days": 135,
+      "age_days": 136,
       "is_stale": true
     },
     {
@@ -965,7 +965,7 @@
       "generated_at": "2026-08-17",
       "page_url": "https://uu5zn.github.io/",
       "route": "/",
-      "age_days": 135,
+      "age_days": 136,
       "is_stale": true
     },
     {
@@ -983,7 +983,7 @@
       "generated_at": "2026-08-17",
       "page_url": "https://uu5zn.github.io/",
       "route": "/",
-      "age_days": 135,
+      "age_days": 136,
       "is_stale": true
     },
     {
@@ -1001,7 +1001,7 @@
       "generated_at": "2026-08-17",
       "page_url": "https://uu5zn.github.io/",
       "route": "/",
-      "age_days": 135,
+      "age_days": 136,
       "is_stale": true
     },
     {
@@ -1019,7 +1019,7 @@
       "generated_at": "2026-08-17",
       "page_url": "https://uu5zn.github.io/",
       "route": "/",
-      "age_days": 135,
+      "age_days": 136,
       "is_stale": true
     }
   ],
@@ -1031,7 +1031,7 @@
       "title": "风向日报 - A股市场情绪分析 | 融资余额、两融轮动与宏观风向标",
       "description": "风向日报为国内A股投资者提供每日动态市场分析。聚合融资余额走势、两融轮动、中美市场联动、股债利差及风险环境解读，助您精准捕捉A股行业轮动与宏观趋势。",
       "data_date": "2026-12-30",
-      "is_stale": false,
+      "is_stale": true,
       "source_datasets": [
         "https://uu5zn.github.io/output/%E5%B8%82%E5%9C%BA%E5%88%86%E6%9E%90%E7%BB%93%E6%9E%9C.json"
       ]
@@ -1043,7 +1043,7 @@
       "title": "融资余额 | 风向日报",
       "description": "A股融资余额走势分析：融资余额变化与股汇变化、大盘/小盘指数同步趋势，两融杠杆资金与流动性状态。",
       "data_date": "2026-12-30",
-      "is_stale": false,
+      "is_stale": true,
       "source_datasets": [
         "https://uu5zn.github.io/output/%E5%B8%82%E5%9C%BA%E5%88%86%E6%9E%90%E7%BB%93%E6%9E%9C.json"
       ]
@@ -1055,7 +1055,7 @@
       "title": "中美联动 | 风向日报",
       "description": "中美股市联动分析：恒生指数、罗素2000、美元兑人民币汇率、HSI-RS2000 相关性及中美联动状态。",
       "data_date": "2026-12-30",
-      "is_stale": false,
+      "is_stale": true,
       "source_datasets": [
         "https://uu5zn.github.io/output/%E5%B8%82%E5%9C%BA%E5%88%86%E6%9E%90%E7%BB%93%E6%9E%9C.json"
       ]
@@ -1067,7 +1067,7 @@
       "title": "股债利差 | 风向日报",
       "description": "股债利差与估值分位分析：股债利差走势、历史分位与股票性价比。",
       "data_date": "2026-12-30",
-      "is_stale": false,
+      "is_stale": true,
       "source_datasets": [
         "https://uu5zn.github.io/output/%E5%B8%82%E5%9C%BA%E5%88%86%E6%9E%90%E7%BB%93%E6%9E%9C.json"
       ]
@@ -1079,7 +1079,7 @@
       "title": "流动性 | 风向日报",
       "description": "市场流动性分析：融资余额、Shibor 1M 利率、流动性状态与 AI 流动性评分。",
       "data_date": "2026-12-30",
-      "is_stale": false,
+      "is_stale": true,
       "source_datasets": [
         "https://uu5zn.github.io/output/%E5%B8%82%E5%9C%BA%E5%88%86%E6%9E%90%E7%BB%93%E6%9E%9C.json"
       ]
@@ -1091,7 +1091,7 @@
       "title": "油金比与国债 | 风向日报",
       "description": "油金比（原油/黄金）历史分位与偏离度，以及美国10年期国债收益率走势。",
       "data_date": "2026-12-30",
-      "is_stale": false,
+      "is_stale": true,
       "source_datasets": [
         "https://uu5zn.github.io/output/%E5%B8%82%E5%9C%BA%E5%88%86%E6%9E%90%E7%BB%93%E6%9E%9C.json"
       ]
@@ -1103,7 +1103,7 @@
       "title": "市场分析 | 风向日报",
       "description": "每日市场分析：行业轮动、指数差异、风险环境、中美联动、流动性、股债利差、油金比、偏离信号与 AI 综合评分。",
       "data_date": "2026-12-30",
-      "is_stale": false,
+      "is_stale": true,
       "source_datasets": [
         "https://uu5zn.github.io/output/%E5%B8%82%E5%9C%BA%E5%88%86%E6%9E%90%E7%BB%93%E6%9E%9C.json"
       ]
@@ -1127,7 +1127,7 @@
       "title": "主升概念 | 风向日报",
       "description": "A股主升概念与热门行业分析：概念热度、市场情绪、轮动甘特图。",
       "data_date": "2026-12-30",
-      "is_stale": false,
+      "is_stale": true,
       "source_datasets": [
         "https://uu5zn.github.io/output/2-%E4%B8%BB%E5%8D%87%E6%A6%82%E5%BF%B5%E6%8A%A5.md"
       ]
@@ -1199,7 +1199,7 @@
       "title": "风险环境 | 风向日报",
       "description": "市场风险环境分析：VIX 波动率、美国10年期国债收益率、风险评分与风险等级。",
       "data_date": "2026-12-30",
-      "is_stale": false,
+      "is_stale": true,
       "source_datasets": [
         "https://uu5zn.github.io/output/%E5%B8%82%E5%9C%BA%E5%88%86%E6%9E%90%E7%BB%93%E6%9E%9C.json"
       ]
