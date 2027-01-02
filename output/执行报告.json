@@ -1,271 +1,271 @@
 {
-  "start_time": "2027-01-01T16:30:18.462017",
-  "end_time": "2027-01-01T16:30:55.627592",
+  "start_time": "2027-01-02T02:06:29.761999",
+  "end_time": "2027-01-02T02:07:13.724874",
   "tasks": [
     {
-      "timestamp": "2027-01-01T16:30:18.462221",
+      "timestamp": "2027-01-02T02:06:29.762133",
       "category": "数据获取",
       "status": "info",
       "message": "开始获取所有数据（实时获取）..."
     },
     {
-      "timestamp": "2027-01-01T16:30:18.462238",
+      "timestamp": "2027-01-02T02:06:29.762150",
       "category": "数据获取",
       "status": "info",
       "message": "获取融资余额数据..."
     },
     {
-      "timestamp": "2027-01-01T16:30:20.695910",
+      "timestamp": "2027-01-02T02:06:32.130326",
       "category": "数据获取",
       "status": "info",
       "message": "获取Shibor数据..."
     },
     {
-      "timestamp": "2027-01-01T16:30:21.835915",
+      "timestamp": "2027-01-02T02:06:33.234741",
       "category": "数据获取",
       "status": "info",
       "message": "获取中美国债收益率数据..."
     },
     {
-      "timestamp": "2027-01-01T16:30:28.818478",
+      "timestamp": "2027-01-02T02:06:44.482514",
       "category": "数据获取",
       "status": "info",
       "message": "获取ETF_510300数据..."
     },
     {
-      "timestamp": "2027-01-01T16:30:29.253268",
+      "timestamp": "2027-01-02T02:06:45.357441",
       "category": "数据获取",
       "status": "info",
       "message": "获取ETF_159845数据..."
     },
     {
-      "timestamp": "2027-01-01T16:30:29.392581",
+      "timestamp": "2027-01-02T02:06:45.636559",
       "category": "数据获取",
       "status": "info",
       "message": "获取ETF_510500数据..."
     },
     {
-      "timestamp": "2027-01-01T16:30:29.559822",
+      "timestamp": "2027-01-02T02:06:45.941859",
       "category": "数据获取",
       "status": "info",
       "message": "获取原油价格数据..."
     },
     {
-      "timestamp": "2027-01-01T16:30:30.963741",
+      "timestamp": "2027-01-02T02:06:47.485116",
       "category": "数据获取",
       "status": "info",
       "message": "获取黄金价格数据..."
     },
     {
-      "timestamp": "2027-01-01T16:30:32.005865",
+      "timestamp": "2027-01-02T02:06:49.534291",
       "category": "数据获取",
       "status": "info",
       "message": "获取股债利差相关数据..."
     },
     {
-      "timestamp": "2027-01-01T16:30:33.730315",
+      "timestamp": "2027-01-02T02:06:51.805272",
       "category": "数据获取",
       "status": "info",
       "message": "计算股债利差数据..."
     },
     {
-      "timestamp": "2027-01-01T16:30:33.733225",
+      "timestamp": "2027-01-02T02:06:51.807952",
       "category": "数据获取",
       "status": "info",
       "message": "并行获取指数数据..."
     },
     {
-      "timestamp": "2027-01-01T16:30:35.128025",
+      "timestamp": "2027-01-02T02:06:53.542814",
       "category": "数据获取",
       "status": "info",
       "message": "并行获取全球板块数据..."
     },
     {
-      "timestamp": "2027-01-01T16:30:35.975532",
+      "timestamp": "2027-01-02T02:06:54.954396",
       "category": "YFinance",
       "status": "warning",
       "message": "3108.T 返回空数据"
     },
     {
-      "timestamp": "2027-01-01T16:30:35.977403",
+      "timestamp": "2027-01-02T02:06:54.955968",
       "category": "数据获取",
       "status": "success",
       "message": "已获取所有数据，共42种数据类型"
     },
     {
-      "timestamp": "2027-01-01T16:30:35.984376",
+      "timestamp": "2027-01-02T02:06:54.962311",
       "category": "数据缓存",
       "status": "success",
       "message": "已保存数据到缓存"
     },
     {
-      "timestamp": "2027-01-01T16:30:35.984577",
+      "timestamp": "2027-01-02T02:06:54.962463",
       "category": "数据获取",
       "status": "success",
       "message": "所有数据已成功获取并缓存"
     },
     {
-      "timestamp": "2027-01-01T16:30:36.682322",
-      "category": "绘图",
-      "status": "success",
-      "message": "rongziyue_ma.svg",
-      "chart_path": "rongziyue_ma.svg"
-    },
-    {
-      "timestamp": "2027-01-01T16:30:36.682419",
-      "category": "融资余额分析",
-      "status": "success",
-      "message": "执行耗时0.70秒"
-    },
-    {
-      "timestamp": "2027-01-01T16:30:36.736851",
+      "timestamp": "2027-01-02T02:06:55.557405",
       "category": "绘图",
       "status": "success",
       "message": "rongziyue_1.svg",
       "chart_path": "rongziyue_1.svg"
     },
     {
-      "timestamp": "2027-01-01T16:30:36.850000",
+      "timestamp": "2027-01-02T02:06:55.637982",
+      "category": "绘图",
+      "status": "success",
+      "message": "rongziyue_ma.svg",
+      "chart_path": "rongziyue_ma.svg"
+    },
+    {
+      "timestamp": "2027-01-02T02:06:55.638044",
+      "category": "融资余额分析",
+      "status": "success",
+      "message": "执行耗时0.68秒"
+    },
+    {
+      "timestamp": "2027-01-02T02:06:55.703473",
       "category": "绘图",
       "status": "success",
       "message": "hsi_rut_comparison.svg",
       "chart_path": "hsi_rut_comparison.svg"
     },
     {
-      "timestamp": "2027-01-01T16:30:36.850084",
+      "timestamp": "2027-01-02T02:06:55.703574",
       "category": "相关性分析",
       "status": "success",
-      "message": "执行耗时0.86秒"
+      "message": "执行耗时0.74秒"
     },
     {
-      "timestamp": "2027-01-01T16:30:37.036248",
+      "timestamp": "2027-01-02T02:06:55.865316",
       "category": "绘图",
       "status": "success",
       "message": "rongziyue_2.svg",
       "chart_path": "rongziyue_2.svg"
     },
     {
-      "timestamp": "2027-01-01T16:30:37.240187",
+      "timestamp": "2027-01-02T02:06:56.048837",
       "category": "绘图",
       "status": "success",
       "message": "liudongxing.svg",
       "chart_path": "liudongxing.svg"
     },
     {
-      "timestamp": "2027-01-01T16:30:37.240377",
+      "timestamp": "2027-01-02T02:06:56.048982",
       "category": "多指标对比",
       "status": "success",
-      "message": "执行耗时1.26秒"
+      "message": "执行耗时1.09秒"
     },
     {
-      "timestamp": "2027-01-01T16:30:38.078758",
+      "timestamp": "2027-01-02T02:06:56.622768",
       "category": "绘图",
       "status": "success",
       "message": "sector_rotation.svg",
       "chart_path": "sector_rotation.svg"
     },
     {
-      "timestamp": "2027-01-01T16:30:38.078808",
+      "timestamp": "2027-01-02T02:06:56.622804",
       "category": "行业轮动",
       "status": "success",
-      "message": "执行耗时0.84秒"
+      "message": "执行耗时0.57秒"
     },
     {
-      "timestamp": "2027-01-01T16:30:38.146449",
+      "timestamp": "2027-01-02T02:06:56.704735",
       "category": "绘图",
       "status": "success",
       "message": "global_sectors.svg",
       "chart_path": "global_sectors.svg"
     },
     {
-      "timestamp": "2027-01-01T16:30:38.146501",
+      "timestamp": "2027-01-02T02:06:56.704770",
       "category": "全球板块轮动",
       "status": "success",
-      "message": "执行耗时0.90秒"
+      "message": "执行耗时0.65秒"
     },
     {
-      "timestamp": "2027-01-01T16:30:39.216799",
+      "timestamp": "2027-01-02T02:06:57.593305",
       "category": "K线图生成",
       "status": "success",
-      "message": "执行耗时1.98秒"
+      "message": "执行耗时1.54秒"
     },
     {
-      "timestamp": "2027-01-01T16:30:39.535911",
+      "timestamp": "2027-01-02T02:06:57.874209",
       "category": "绘图",
       "status": "success",
       "message": "jyb_gz.svg",
       "chart_path": "jyb_gz.svg"
     },
     {
-      "timestamp": "2027-01-01T16:30:39.535976",
+      "timestamp": "2027-01-02T02:06:57.874295",
       "category": "油金比分析",
       "status": "success",
-      "message": "执行耗时0.32秒"
+      "message": "执行耗时0.28秒"
     },
     {
-      "timestamp": "2027-01-01T16:30:39.536928",
+      "timestamp": "2027-01-02T02:06:57.875011",
       "category": "股债利差",
       "status": "warning",
       "message": "执行耗时0.00秒"
     },
     {
-      "timestamp": "2027-01-01T16:30:36.682397",
+      "timestamp": "2027-01-02T02:06:55.638027",
       "category": "融资余额分析",
       "status": "success",
-      "message": "耗时0.70秒, 尝试1次",
+      "message": "耗时0.68秒, 尝试1次",
       "error": null
     },
     {
-      "timestamp": "2027-01-01T16:30:36.850060",
+      "timestamp": "2027-01-02T02:06:55.703557",
       "category": "相关性分析",
       "status": "success",
-      "message": "耗时0.86秒, 尝试1次",
+      "message": "耗时0.74秒, 尝试1次",
       "error": null
     },
     {
-      "timestamp": "2027-01-01T16:30:37.240353",
+      "timestamp": "2027-01-02T02:06:56.048966",
       "category": "多指标对比",
       "status": "success",
-      "message": "耗时1.26秒, 尝试1次",
+      "message": "耗时1.09秒, 尝试1次",
       "error": null
     },
     {
-      "timestamp": "2027-01-01T16:30:38.078783",
+      "timestamp": "2027-01-02T02:06:56.622787",
       "category": "行业轮动",
       "status": "success",
-      "message": "耗时0.84秒, 尝试1次",
+      "message": "耗时0.57秒, 尝试1次",
       "error": null
     },
     {
-      "timestamp": "2027-01-01T16:30:38.146477",
+      "timestamp": "2027-01-02T02:06:56.704754",
       "category": "全球板块轮动",
       "status": "success",
-      "message": "耗时0.90秒, 尝试1次",
+      "message": "耗时0.65秒, 尝试1次",
       "error": null
     },
     {
-      "timestamp": "2027-01-01T16:30:39.216769",
+      "timestamp": "2027-01-02T02:06:57.593282",
       "category": "K线图生成",
       "status": "success",
-      "message": "耗时1.98秒, 尝试1次",
+      "message": "耗时1.54秒, 尝试1次",
       "error": null
     },
     {
-      "timestamp": "2027-01-01T16:30:39.535954",
+      "timestamp": "2027-01-02T02:06:57.874272",
       "category": "油金比分析",
       "status": "success",
-      "message": "耗时0.32秒, 尝试1次",
+      "message": "耗时0.28秒, 尝试1次",
       "error": null
     },
     {
-      "timestamp": "2027-01-01T16:30:39.536900",
+      "timestamp": "2027-01-02T02:06:57.874995",
       "category": "股债利差",
       "status": "warning",
       "message": "耗时0.00秒, 尝试1次",
       "error": null
     },
     {
-      "timestamp": "2027-01-01T16:30:55.627430",
+      "timestamp": "2027-01-02T02:07:13.724759",
       "category": "市场分析",
       "status": "success",
       "message": "分析结果已保存到: /home/runner/work/analyse/analyse/output/市场分析结果.json"
@@ -320,7 +320,7 @@
     ]
   ],
   "market_signals": {},
-  "data_date": "2027-01-01",
+  "data_date": "2027-01-02",
   "detailed_output": {
     "sector_rotation": "\n📊 近1月行业表现:\n  1. 美股能源: +0.52% (当日: +0.11%)\n  2. 美股医药: -1.17% (当日: -0.58%)\n  3. 美股科技: -1.26% (当日: -1.06%)\n  4. 美股金融: -2.63% (当日: -0.96%)\n  5. 美股消费: -3.04% (当日: -0.72%)\n  6. 美股工业: -3.69% (当日: -1.49%)\n\n🏆 领涨: 美股能源, 美股医药\n📉 落后: 美股消费, 美股工业\n",
     "index_divergence": "\n📊 近30日涨跌幅:\n  纳斯达克100: +0.26% (当日: -0.96%, 波动率: 25.6%)\n  标普500:     -0.79% (当日: -0.90%, 波动率: 20.6%)\n  罗素2000:    -3.42% (当日: -0.90%, 波动率: 18.1%)\n\n🔗 日收益率相关性:\n  纳指-标普:   0.878\n  纳指-罗素:   0.858\n  标普-罗素:   0.850\n\n📈 近期趋势:\n  纳指: 上涨趋势\n  标普: 上涨趋势\n  罗素: 下跌趋势\n",
@@ -331,7 +331,7 @@
     "oil_gold_ratio": "\n📊 油金比指标:\n  当前值: 0.022 (85分位)\n  当日变化: +2.63%\n  5日变化: +1.75%\n  30日变化: -1.98%\n\n📏 标准化处理:\n  油金比Z-score: +0.988 (均值: 0.0187, 标准差: 0.0039)\n  美债Z-score: -0.202\n\n📐 偏离度分析:\n  偏离度: 1.190\n  偏离档次: 中度偏离\n"
   },
   "ai_insights": {
-    "timestamp": "2027-01-01T16:30:39.590316",
+    "timestamp": "2027-01-02T02:06:57.920694",
     "cross_indicator_analysis": {
       "correlations": [],
       "conflicts": [],
@@ -412,9 +412,9 @@
     }
   },
   "divergence_analysis": {
-    "total_signals": 16,
+    "total_signals": 15,
     "high_severity": 12,
-    "medium_severity": 4,
+    "medium_severity": 3,
     "low_severity": 0,
     "by_group": {
       "中美联动": [
@@ -463,17 +463,6 @@
           "current_value": 0.9899,
           "expected_value": 0.9569,
           "detail": "当前值在MA5之下方（向下），MA10之下方（向上），MA20之上方（向上），MA60之下方（向下）；均线纠结。"
-        },
-        {
-          "indicator": "US_Industrials",
-          "benchmark": "XLI",
-          "method": "correlation_drift",
-          "severity": 0.66,
-          "direction": "positive",
-          "description": "美国工业与XLI的正相关关系正在断裂：历史平均相关1.00，近期1.00，漂移+0.00",
-          "current_value": 1.0,
-          "expected_value": 1.0,
-          "detail": "当前值在MA5之下方（向上），MA10之下方（向上），MA20之下方（向上），MA60之下方（向下）；均线纠结。"
         }
       ],
       "国内指标": [
@@ -762,18 +751,6 @@
         "detail": "当前值在MA5之下方（向下），MA10之下方（向上），MA20之上方（向上），MA60之下方（向下）；均线纠结。"
       },
       {
-        "indicator": "US_Industrials",
-        "benchmark": "XLI",
-        "method": "correlation_drift",
-        "severity": 0.66,
-        "direction": "positive",
-        "description": "美国工业与XLI的正相关关系正在断裂：历史平均相关1.00，近期1.00，漂移+0.00",
-        "group": "全球板块",
-        "current_value": 1.0,
-        "expected_value": 1.0,
-        "detail": "当前值在MA5之下方（向上），MA10之下方（向上），MA20之下方（向上），MA60之下方（向下）；均线纠结。"
-      },
-      {
         "indicator": "GC",
         "benchmark": "^GSPC",
         "method": "zscore_divergence",
@@ -812,9 +789,9 @@
       "人民币汇率与罗素2000的正相关关系正在断裂：历史平均相关0.01，近期0.30，漂移+0.29",
       "人民币汇率与标普500的正相关关系正在断裂：历史平均相关0.00，近期0.29，漂移+0.29",
       "纳斯达克100(科技)当前水平偏高于基准应有的预测值，残差7.61（阈值7.33）",
-      "美国工业与XLI的正相关关系正在断裂：历史平均相关1.00，近期1.00，漂移+0.00",
-      "黄金价格的Z-score(-1.28)低于基准低于应有的水平(-0.71)，分歧-1.98σ"
+      "黄金价格的Z-score(-1.28)低于基准低于应有的水平(-0.71)，分歧-1.98σ",
+      "中美国债利差的Z-score(-2.33)低于基准低于应有的水平(-0.47)，分歧-1.86σ"
     ]
   },
-  "duration": "19.64秒"
+  "duration": "18.76秒"
 }

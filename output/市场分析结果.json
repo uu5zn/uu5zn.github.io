@@ -1,5 +1,5 @@
 {
-  "data_date": "2027-01-01",
+  "data_date": "2027-01-02",
   "insights": [
     [
       "行业轮动",
@@ -52,7 +52,7 @@
     "oil_gold_ratio": "\n📊 油金比指标:\n  当前值: 0.022 (85分位)\n  当日变化: +2.63%\n  5日变化: +1.75%\n  30日变化: -1.98%\n\n📏 标准化处理:\n  油金比Z-score: +0.988 (均值: 0.0187, 标准差: 0.0039)\n  美债Z-score: -0.202\n\n📐 偏离度分析:\n  偏离度: 1.190\n  偏离档次: 中度偏离\n"
   },
   "ai_insights": {
-    "timestamp": "2027-01-01T16:30:39.590316",
+    "timestamp": "2027-01-02T02:06:57.920694",
     "cross_indicator_analysis": {
       "correlations": [],
       "conflicts": [],
@@ -133,9 +133,9 @@
     }
   },
   "divergence_analysis": {
-    "total_signals": 16,
+    "total_signals": 15,
     "high_severity": 12,
-    "medium_severity": 4,
+    "medium_severity": 3,
     "low_severity": 0,
     "by_group": {
       "中美联动": [
@@ -184,17 +184,6 @@
           "current_value": 0.9899,
           "expected_value": 0.9569,
           "detail": "当前值在MA5之下方（向下），MA10之下方（向上），MA20之上方（向上），MA60之下方（向下）；均线纠结。"
-        },
-        {
-          "indicator": "US_Industrials",
-          "benchmark": "XLI",
-          "method": "correlation_drift",
-          "severity": 0.66,
-          "direction": "positive",
-          "description": "美国工业与XLI的正相关关系正在断裂：历史平均相关1.00，近期1.00，漂移+0.00",
-          "current_value": 1.0,
-          "expected_value": 1.0,
-          "detail": "当前值在MA5之下方（向上），MA10之下方（向上），MA20之下方（向上），MA60之下方（向下）；均线纠结。"
         }
       ],
       "国内指标": [
@@ -483,18 +472,6 @@
         "detail": "当前值在MA5之下方（向下），MA10之下方（向上），MA20之上方（向上），MA60之下方（向下）；均线纠结。"
       },
       {
-        "indicator": "US_Industrials",
-        "benchmark": "XLI",
-        "method": "correlation_drift",
-        "severity": 0.66,
-        "direction": "positive",
-        "description": "美国工业与XLI的正相关关系正在断裂：历史平均相关1.00，近期1.00，漂移+0.00",
-        "group": "全球板块",
-        "current_value": 1.0,
-        "expected_value": 1.0,
-        "detail": "当前值在MA5之下方（向上），MA10之下方（向上），MA20之下方（向上），MA60之下方（向下）；均线纠结。"
-      },
-      {
         "indicator": "GC",
         "benchmark": "^GSPC",
         "method": "zscore_divergence",
@@ -533,8 +510,8 @@
       "人民币汇率与罗素2000的正相关关系正在断裂：历史平均相关0.01，近期0.30，漂移+0.29",
       "人民币汇率与标普500的正相关关系正在断裂：历史平均相关0.00，近期0.29，漂移+0.29",
       "纳斯达克100(科技)当前水平偏高于基准应有的预测值，残差7.61（阈值7.33）",
-      "美国工业与XLI的正相关关系正在断裂：历史平均相关1.00，近期1.00，漂移+0.00",
-      "黄金价格的Z-score(-1.28)低于基准低于应有的水平(-0.71)，分歧-1.98σ"
+      "黄金价格的Z-score(-1.28)低于基准低于应有的水平(-0.71)，分歧-1.98σ",
+      "中美国债利差的Z-score(-2.33)低于基准低于应有的水平(-0.47)，分歧-1.86σ"
     ]
   }
 }
